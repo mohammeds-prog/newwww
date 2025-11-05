@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome CHCP - Dental",
+  "Type": "Screen",
+  "Id": "riTz1YXQRUSmkEbottfXHg",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/riTz1YXQRUSmkEbottfXHg",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/CzjKgdm1T02sgMLljrQsaQ",
+  "Created": "2025-08-25T14:06:11.1056444Z",
+  "Updated": "2025-08-25T14:06:11.1056444Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8RWYdWRtQk6CbQC19xWdrw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" CVScreenId="0d74acee-3b3f-4fd8-b0af-2f3860035121" CvType="AnyWordGroup" DesignTimeRectangle="1382, 616, 230, 56" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Other Insurance? Account # Account Name Network Electronic Claims' tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='TD' /&gt;" Guid="beb5a347-1dd0-4047-9d48-ecfc8975a55d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0d74acee-3b3f-4fd8-b0af-2f3860035121" CvTextArea="1179, 643, 78, 14" CvTextArgument="Account #" CvType="Text" DesignTimeRectangle="1180, 616, 200, 56" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Other Insurance? Account # Account Name Network Electronic Claims' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;webctrl type='' tag='TH' class='' aaname='Account #' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Account #' /&gt;" Guid="a4455240-b052-442f-b51b-0b5386ca14bd" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1a8e82e8dba7d5fd0a343ea8a74e895a.png" xmlns="">0B7NUAI81YEy93BJWt3DIGA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

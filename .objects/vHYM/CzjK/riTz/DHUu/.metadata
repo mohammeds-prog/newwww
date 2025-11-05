@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Total $50.00",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "DHUu6WZ9uUmrU_ixtuM2uw",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/DHUu6WZ9uUmrU_ixtuM2uw",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/riTz1YXQRUSmkEbottfXHg",
+  "Created": "2025-08-28T14:26:01.9552068Z",
+  "Updated": "2025-08-28T14:26:01.9552068Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

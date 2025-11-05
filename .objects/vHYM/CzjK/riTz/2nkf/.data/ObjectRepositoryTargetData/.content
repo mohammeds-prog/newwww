@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="BbDG4R6eYEyWXQLCj1G10w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/search" CVScreenId="e624f617-e71f-429f-84ad-7d07481eefd9" CvElementArea="597, 686, 155, 54" CvType="InputBox" DesignTimeRectangle="600, 688, 150, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='patient_dob_0' type='text' tag='INPUT' class='mat-datepicker-input ng-untouched ng-pristine ng-valid' aaname='Patient Date of Birth' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ad9c3208-e775-4843-8479-c5edddeafc8f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Patient Search' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e624f617-e71f-429f-84ad-7d07481eefd9" CvTextArea="600, 645, 147, 14" CvTextArgument="Patient Date of Birth" CvType="Text" DesignTimeRectangle="600, 641, 175, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname=' Patient Date of Birth ' type='' tag='TH' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Patient Date of Birth' /&gt;" Guid="3440535e-72a4-405e-931b-4143d3cd6605" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="be33bb470d599e2d6ec5fc31b9e9c27f.png" xmlns="">04dwuIye6h0yRqDv-iSXfQA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

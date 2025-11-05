@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5iJQFg_P_kGVFc2DW-z5fQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" DesignTimeRectangle="1382, 686, 174, 40" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Other Insurance? Account # Account Name Network Electronic Claims' tag='TABLE' /&gt;&lt;webctrl tableRow='3' tag='SPAN' /&gt;" Guid="7661ee6a-1668-46db-9f2c-bb2b65a4cc05" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f1436df3e7ad9a2d78b0e01afbfecc38.png" xmlns="">0qeisfgc3v0SuSD-mZCNElw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

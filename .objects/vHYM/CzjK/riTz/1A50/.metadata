@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Clear all Codes(2)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "1A50u2tfXEe-xQ49Q_n9rA",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/1A50u2tfXEe-xQ49Q_n9rA",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/riTz1YXQRUSmkEbottfXHg",
+  "Created": "2025-08-29T21:33:55.0816798Z",
+  "Updated": "2025-08-29T21:33:55.0816798Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Z69AWeWIS0ypGCcmhk-g2g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/search" CVScreenId="942b5923-4c4d-4ef8-bf7a-21eb4f450634" CvElementArea="284, 987, 107, 47" CvTextArea="311, 1001, 53, 14" CvTextArgument="Search" CvType="Button" DesignTimeRectangle="287, 988, 102, 44" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' Search ' tag='BUTTON' type='submit' /&gt;" Guid="a1c77d7f-8619-4ed2-8b74-8ab81846e2fd" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Patient Search' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="35d2a08adc78bfcde4efc536755a2c24.png" xmlns="">08pJmMDiIAEG3FPJusHS-mg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

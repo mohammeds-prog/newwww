@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Procedure Code Search",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "FEQtqIJlTEynZtSQl_MWpg",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/FEQtqIJlTEynZtSQl_MWpg",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/riTz1YXQRUSmkEbottfXHg",
+  "Created": "2025-10-22T16:42:05.4386335Z",
+  "Updated": "2025-10-22T16:42:05.4386335Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

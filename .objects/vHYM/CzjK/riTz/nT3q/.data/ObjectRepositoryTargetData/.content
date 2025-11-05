@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ySv0xT87zEG53miil0cbAQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/results" CVScreenId="0e319181-7e92-4836-9dc7-e752fa034747" CvElementArea="691, 790, 169, 48" CvTextArea="716, 805, 118, 14" CvTextArgument="Confirm Patient" CvType="Button" DesignTimeRectangle="693, 792, 165, 44" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='mat-mdc-dialog-0' tag='A' /&gt;" Guid="cc6cc190-0838-472e-87e0-71661a8d6f5a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Patient Results' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fb6e98639f3e1476fe1aed4f19463ce4.png" xmlns="">0wVnS1rmn0kiV-6mCA-qQuw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

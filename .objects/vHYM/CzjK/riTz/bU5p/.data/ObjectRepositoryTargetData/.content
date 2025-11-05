@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9mcAN6Hk8EKdLWRvLM5Viw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BGBQLOBVZLPPLGQOGZ04st380eoZ1sz013ZSVVGSLEBOVVPPEKZEEPVKVOZBSLQPEQLZ702Z2le7ZLGLGPLGGZqZLLLLLPKBSKZLGZEEPOLPVGVZ2xxwZq/den/coverage" CVScreenId="af4637ff-01d2-47ac-9b77-e381fec7a5bf" CvElementArea="1356, 424, 216, 53" CvType="InputBox" DesignTimeRectangle="1359, 426, 210, 50" ElementType="DropDown" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl id='quadrant_dropdown_0' tableRow='2' tag='SELECT' /&gt;" Guid="c91f6d49-86d8-4149-be9e-93bd709e578f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5a79877f4b5ae29d9494bac904105273.png" xmlns="">0ssnFKh0UBUiNNV71i-oQ9w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

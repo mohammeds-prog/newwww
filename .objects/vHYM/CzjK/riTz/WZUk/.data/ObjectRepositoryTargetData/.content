@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eJShmzGtg0GJC5dG1o--bQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" CVScreenId="8eaf87bd-d1d5-4256-aa9f-6c5ea99bd6b2" CvType="AnyWordGroup" DesignTimeRectangle="929, 542, 230, 56" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Subscriber Subscriber Date of Birth Plan Type Plan Renews Initial Coverage Date Current Coverage' tag='TABLE' /&gt;&lt;webctrl tableRow='5' tag='TD' /&gt;" Guid="040d93cb-3724-4ab7-a05e-73fef6a59135" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8eaf87bd-d1d5-4256-aa9f-6c5ea99bd6b2" CvTextArea="726, 569, 159, 14" CvTextArgument="Initial Coverage Date" CvType="Text" DesignTimeRectangle="727, 542, 200, 56" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Subscriber Subscriber Date of Birth Plan Type Plan Renews Initial Coverage Date Current Coverage' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;webctrl type='' tag='TH' class='' aaname='Initial Coverage Date' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Initial Coverage Date' /&gt;" Guid="b132b366-af76-46ef-9c07-74c38a702c63" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3370f385fa668b6d90500f5b19d758cc.png" xmlns="">0aTmRr0CVMUuJEYYsMHnE6Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

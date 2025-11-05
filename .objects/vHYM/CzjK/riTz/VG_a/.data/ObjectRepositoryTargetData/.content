@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rLV0d-GeeUumt45DCJNLAw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/search" CVScreenId="089ba833-8694-4f68-9ac7-9463caf9fd70" CvElementArea="312, 686, 216, 55" CvType="InputBox" DesignTimeRectangle="315, 688, 210, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='patient_id_0' type='text' tag='INPUT' class='ng-untouched ng-pristine ng-valid' aaname='Patient ID (or SSN)' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="40c3d33e-fa30-4704-ad1d-09ca4178b79e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Patient Search' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="089ba833-8694-4f68-9ac7-9463caf9fd70" CvTextArea="314, 645, 129, 18" CvTextArgument="Patient ID (or SSN)" CvType="Text" DesignTimeRectangle="315, 641, 283, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname='Patient ID (or SSN)' type='' tag='TH' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Patient ID (or SSN)' /&gt;" Guid="d31aca2f-b365-4e35-8a4d-1565fbb24d4c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="72bb98157a8672a0586ae65b74a5a096.png" xmlns="">0dBf3JXYqbUurD7jp4Dxe5A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

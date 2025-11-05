@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fFnTzrC1hEawdlr2T3SnIA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5KLPVVOBQZLKPGPLLLZ3406sdZ71s831wZOBPKKLKGPOPBSVEZEEEQPKGZOKBPOGPPZ702Z2le7ZLGLGPLPLZLKEGPLPSZLLLLLBOOPKZLBZEKQOBGLQSZ2xxwGZq/den/coverage" DesignTimeRectangle="824, 426, 175, 127" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-collapsible&amp;gt;section&amp;gt;div&amp;gt;cigna-procedure-code-search-dental&amp;gt;cigna-procedure-code-results-dental&amp;gt;div&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;cigna-procedure-code-result-item-variation-dental&amp;gt;div&amp;gt;div' idx='2' tableCol='3' tableRow='2' tag='DIV' /&gt;" Guid="457b3378-a148-4fe1-a969-e471bf993969" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2cf08f91afae50f88922ffed48434613.png" xmlns="">08QL9pAAvAEqU-_eEe90reQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

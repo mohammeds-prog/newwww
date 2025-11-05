@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome CHCP - Dental",
+  "Type": "App",
+  "Id": "vHYMGhVu_ka4D4moHfGA2Q",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/vHYMGhVu_ka4D4moHfGA2Q",
+  "Created": "2025-08-25T14:06:11.0707843Z",
+  "Updated": "2025-08-25T14:06:11.0707843Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

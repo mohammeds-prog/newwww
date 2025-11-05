@@ -1,0 +1,14 @@
+﻿{
+  "Name": "THE OPTIONS CLEARING CO…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "t5COjY3B00yrZP2Ir2rJiw",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/t5COjY3B00yrZP2Ir2rJiw",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/riTz1YXQRUSmkEbottfXHg",
+  "Created": "2025-08-28T14:25:10.1608541Z",
+  "Updated": "2025-08-28T14:25:10.1608541Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

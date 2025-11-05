@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QDdO0J1fkUaWaR0ZLSkyqg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5QKKGVQBQZLSGQGQOGZx3543ZdpseoZQVBLLLVLBKVLSBKZEGOLGBBZELQOSLGPKZ702Z2le7ZLGLGPLPKZqZLLLLLLSQVLZLPZBVEVBKQKOZs2xxwZq/den/coverage" CVScreenId="92cdfed7-0636-4961-bbcf-c787969f1f14" CvTextArea="807, 767, 110, 14" CvTextArgument="Clear all Codes" CvType="Text" DesignTimeRectangle="785, 756, 156, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' Clear all Codes ' parentid='CPT_SEARCH' tag='BUTTON' type='button' /&gt;" Guid="7fc123aa-a683-47af-b35d-84057da49091" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="92cdfed7-0636-4961-bbcf-c787969f1f14" CvElementArea="636, 752, 137, 48" CvTextArea="664, 767, 79, 14" CvTextArgument="Edit Codes" CvType="Button" DesignTimeRectangle="639, 754, 130, 44" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname=' Edit Codes ' parentid='CPT_SEARCH' tag='BUTTON' type='button' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Edit Codes' /&gt;" Guid="3a985ed2-5f76-464d-a86d-3a78e261a2ea" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a03fab66385712e77e35b8ad8464a8f6.png" xmlns="">0dH_LQBe0Nk2MTgNgFDAPOg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

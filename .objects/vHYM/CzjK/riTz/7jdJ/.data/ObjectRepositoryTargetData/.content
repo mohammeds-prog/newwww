@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dlavTQWO5kqL0HbGgl_I5g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" CVScreenId="ce2449d4-c728-4449-a6c1-6f6c9a560102" CvType="AnyWordGroup" DesignTimeRectangle="462, 616, 235, 40" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='TD' /&gt;" Guid="b8526153-70d5-4442-9735-86107e1795ff" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="ce2449d4-c728-4449-a6c1-6f6c9a560102" CvTextArea="308, 627, 74, 14" CvTextArgument="Patient ID" CvType="Text" DesignTimeRectangle="310, 616, 150, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='TH' class='' aaname='Patient ID' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Patient ID' /&gt;" Guid="69309595-577e-4a98-8f80-c9c772a7ab58" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c2a32c39dd2916c47bd7ee44ce8cc430.png" xmlns="">0spsXO-0gw0SuQ_V8Es20ZQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

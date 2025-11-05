@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2OKs4cxhJkCx-kjqHJ5dZA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/results" CVScreenId="0c53373f-0e92-42c2-b256-dc20f10455ce" CvTextArea="328, 779, 94, 14" CvTextArgument="U76631871" CvType="Text" DesignTimeRectangle="330, 780, 93, 16" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl parentid='patientIdBody_0' tableRow='2' tag='BUTTON' /&gt;" Guid="17c3b771-07ff-4b98-9a0a-1b4043fac968" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Patient Results' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0c53373f-0e92-42c2-b256-dc20f10455ce" CvTextArea="336, 703, 73, 14" CvTextArgument="Patient ID" CvType="Text" DesignTimeRectangle="337, 700, 71, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname=' Patient ID ' type='' tag='DIV' class='mat-sort-header-content ng-tns-c1267148319-9' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Patient ID' /&gt;" Guid="fe10fdc6-2dd5-4af4-a83a-572c61d3949e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="89eb1e47c9d194a4044fe7068a974019.png" xmlns="">0kRegSp2hikWv1rZyzas9YA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

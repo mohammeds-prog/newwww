@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7BJVR4eB40iks_8gvDpU9Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOSSKPGQZLVPKGQQLZ73408Zl0bp3lZLSPEKLSOPKOEPSQZEEBEOPOZKKKKSEGBZ702Z2le7ZLGLGPLPGZqZLLLLLSGQPPZLGZBBBQVBEQQZ2xxwZq/den/coverage" CVScreenId="15a84599-cbed-4136-a3a0-deaedabde944" CvType="AnyWordGroup" DesignTimeRectangle="1382, 765, 172, 16" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Other Insurance? Is Cigna Primary? Other Insurance Verified Account # Account Name Network Electronic Claims' tag='TABLE' /&gt;&lt;webctrl tableRow='5' tag='SPAN' /&gt;" Guid="941b9f91-07f7-4df7-a5ad-1d4bddf39f98" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="15a84599-cbed-4136-a3a0-deaedabde944" CvTextArea="1179, 764, 111, 14" CvTextArgument="Account Name" CvType="Text" DesignTimeRectangle="1180, 753, 200, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Other Insurance? Is Cigna Primary? Other Insurance Verified Account # Account Name Network Electronic Claims' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;webctrl type='' tag='TH' class='' aaname='Account Name' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Account Name' /&gt;" Guid="25dec611-d0da-4838-8d80-7751bf028d10" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="80e73d1f0ecf331dbb4897154418a0a8.png" xmlns="">0-OJ3y250uEOlF_cgTnpUXw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

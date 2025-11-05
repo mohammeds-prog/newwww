@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Initial Coverage Date",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "WZUk6et0QEa0SwgK4_EYGg",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/WZUk6et0QEa0SwgK4_EYGg",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/riTz1YXQRUSmkEbottfXHg",
+  "Created": "2025-08-28T16:31:01.2142005Z",
+  "Updated": "2025-08-28T16:31:01.2142005Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

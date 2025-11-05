@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MD53Wh_LZk-ndCUgmA3vJQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OSSEGVOGZLGGBPLGEZx13ib34Zi32o3zZLKSVQLOGELGPPLLZPBSKVGLZGVVBBLGVPZ702Z2le7ZLGLGPLPBZLGEGPLEQZLLLLLGVSPGZLBZEBBGEPEOOZ2xxwxZq/den/coverage" CVScreenId="6e297385-94c4-4aa0-a666-6b7ee6f2a8a3" CvElementArea="287, 878, 1350, 71" CvType="InputBox" DesignTimeRectangle="287, 879, 1348, 69" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='BRN_HISTORY' tag='BUTTON' type='' class='collapsible__header' aaname='Benefit Reference Number History' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Benefit Reference Number History' /&gt;" Guid="d28b5c06-97b4-4b51-b006-120f98dc39f6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="6e297385-94c4-4aa0-a666-6b7ee6f2a8a3" CvElementArea="287, 878, 1350, 71" CvType="InputBox" DesignTimeRectangle="308, 902, 270, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='BRN_HISTORY' tag='SPAN' type='' class='collapsible__header-text' aaname='Benefit Reference Number History' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Benefit Reference Number History' /&gt;" Guid="bf216a72-2316-4751-91a4-7011c37e7e27" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b907e7283ca70fad0284e22c96eb0a50.png" xmlns="">0d1omGB1JFkiEBi12kyyJjw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

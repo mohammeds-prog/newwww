@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button 'Clear all Codes'(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "yaT3k8BttkSJ8-vJhd_P6A",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/yaT3k8BttkSJ8-vJhd_P6A",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/riTz1YXQRUSmkEbottfXHg",
+  "Created": "2025-09-23T19:29:48.8813457Z",
+  "Updated": "2025-09-23T19:29:48.8813457Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

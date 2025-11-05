@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Patient ID",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "7jdJ94jrfE6q1tL-SXk59A",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/7jdJ94jrfE6q1tL-SXk59A",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/riTz1YXQRUSmkEbottfXHg",
+  "Created": "2025-08-28T14:23:57.5119632Z",
+  "Updated": "2025-08-28T14:23:57.5119632Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
