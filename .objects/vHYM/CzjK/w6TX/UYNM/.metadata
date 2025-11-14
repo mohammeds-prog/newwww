@@ -1,0 +1,14 @@
+﻿{
+  "Name": "D3330",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "UYNMTepqskK5XSQmFpxx9Q",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/UYNMTepqskK5XSQmFpxx9Q",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/w6TXXUTEC0-zMBbyImAzXg",
+  "Created": "2025-11-10T15:44:25.8210569Z",
+  "Updated": "2025-11-10T15:44:25.8210569Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

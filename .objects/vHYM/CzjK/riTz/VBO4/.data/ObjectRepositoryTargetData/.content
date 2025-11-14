@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Z0HYd0gM-U6aEMyw7DwIIA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLKGSGQVSZiw3ll3Zy317s3ZKSSVPLSSVPBLEKLZEEEQPKGZGQGOVLQLKZ702Z2le7ZGGLGPLPLZqZLLLLLBOOPKZLGZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="4a347b62-217d-47ed-a5b3-fb40340dfb9c" CvElementArea="305, 989, 320, 48" CvTextArea="332, 1005, 266, 14" CvTextArgument="Generate Benefit Reference Number" CvType="Button" DesignTimeRectangle="308, 992, 315, 44" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='BUTTON' type='button' /&gt;" Guid="95db22d5-a3a9-4b5d-a94f-bd0ad7c771c9" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="70fd0a41ff19bdadf059754de556fb29.png" xmlns="">0nn684viIzkqbZGHG0s1TCw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GVTgtMzJ7USKa-CvQhvaMg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLEGLPLGSZ1s7312wZz0y3ZKOEVVLSSVPBLEKLZEEEQPKGZGQGOVGSOLZ702Z2le7ZGGLGPLPLZLEEGPLBPZLLLLLBOOPKZLKZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="382aa9a7-e80b-4c7e-b8f8-eb4e7039502b" CvType="AnyWordGroup" DesignTimeRectangle="1270, 553, 81, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl class='currency__dollars' tag='SPAN' type='' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="ba89d2c5-6329-4573-8f87-a535ad5377ea" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="382aa9a7-e80b-4c7e-b8f8-eb4e7039502b" CvTextArea="1330, 423, 173, 17" CvTextArgument="Benefit Maximums" CvType="Text" DesignTimeRectangle="1240, 419, 354, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='ng-star-inserted' tag='H3' type='' aaname=' Benefit Maximums ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Benefit Maximums' /&gt;" Guid="913f737a-fceb-4e91-82e4-467b124a8082" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2494005a8116e2f09c0221ee46beb49f.png" xmlns="">0W3uWbz2qR0qaCzx-3xKDIQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

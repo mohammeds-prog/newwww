@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UZ4_VxnPq0aPrpF5M3jyhw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLKGSGQVSZiw3ll3Zy317s3ZKSSVPLSSVPBLEKLZEEEQPKGZGQGOVLQLKZ702Z2le7ZGGLGPLPLZqZLLLLLBOOPKZLGZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="918f1815-99a1-49b4-860d-740311e84b5a" CvElementArea="1561, 602, 34, 30" CvType="ArrowButton" DesignTimeRectangle="1566, 606, 24, 24" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl tableRow='6' tag='svg' /&gt;" Guid="6c53515a-8edc-4e64-98ee-43d98e3bf629" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="918f1815-99a1-49b4-860d-740311e84b5a" CvTextArea="307, 608, 53, 14" CvTextArgument="D7210" CvType="Text" DesignTimeRectangle="308, 606, 53, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='DIV' class='' aaname='D7210' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='D7210' /&gt;" Guid="157139f7-bd40-40d6-a447-e0dd5d32100b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a6e5161fb7dac41369f5d139cd6a3b8f.png" xmlns="">0bu27XxnyUk-Tz_-cBCC2Tw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

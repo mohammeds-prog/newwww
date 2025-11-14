@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SQOZTAxdOkSgaY7M-xfkDQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5VGOBBBEBZGGLSGQOVZp31s704Z204X1wd31swZSGEBPLOLBKSBVPOZEPLQQLBZKGPQVQPVZ702Z2le7ZLGLGPLPPZqZLLLLLLPKBPZLGZEBGQPVPBPZ2xxwZq/den/coverage" CVScreenId="e00cfdfd-5711-4dbe-a6c5-97a3637c7e59" CvType="AnyWordGroup" DesignTimeRectangle="556, 742, 58, 13" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-coverage-dental-networks&amp;gt;div&amp;gt;cigna-coverage-dental-deductible&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;cigna-chcp-round-graph&amp;gt;p&amp;gt;strong' idx='2' tag='STRONG' /&gt;" Guid="35a65d28-b7d6-41e4-8514-a0edf1ca0e88" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e00cfdfd-5711-4dbe-a6c5-97a3637c7e59" CvTextArea="511, 740, 104, 14" CvTextArgument="Total: $150.00" CvType="Text" DesignTimeRectangle="513, 739, 189, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='footer' type='' tag='P' aaname=' Total: ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Total: $150.00' /&gt;" Guid="28f410f0-c507-4ed8-ba3f-6aecd96c3699" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c248e2eebe25406e1c08e7efb05c4246.png" xmlns="">0nUXtVBjjV0mI2KejjL64TA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

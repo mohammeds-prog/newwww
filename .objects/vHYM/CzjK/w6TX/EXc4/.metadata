@@ -1,0 +1,14 @@
+﻿{
+  "Name": "D2393",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "EXc4vwn7OUy8fQ_yZ0impw",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/EXc4vwn7OUy8fQ_yZ0impw",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/w6TXXUTEC0-zMBbyImAzXg",
+  "Created": "2025-11-10T15:43:39.8815762Z",
+  "Updated": "2025-11-10T15:43:39.8815762Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

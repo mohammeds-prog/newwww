@@ -1,0 +1,13 @@
+﻿{
+  "Name": "$1,250.00",
+  "Type": "Element",
+  "Id": "hfu15rcV1k-sA5mVar1SXg",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/hfu15rcV1k-sA5mVar1SXg",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/w6TXXUTEC0-zMBbyImAzXg",
+  "Created": "2025-11-10T15:13:19.1339479Z",
+  "Updated": "2025-11-10T15:13:19.1339479Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

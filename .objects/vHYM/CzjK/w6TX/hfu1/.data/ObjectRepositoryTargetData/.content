@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NyupxlwPFUuO77fxRyeaUQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLKGSGQVSZiw3ll3Zy317s3ZKSSVPLSSVPBLEKLZEEEQPKGZGQGOVLQLKZ702Z2le7ZGGLGPLPLZqZLLLLLBOOPKZLGZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="8dd8d0fa-0e34-4752-a7d0-1bda45d27f29" CvElementArea="1218, 632, 34, 33" CvType="RadioButton" DesignTimeRectangle="1220, 634, 394, 30" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ng-star-inserted' css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-coverage-dental-networks&amp;gt;div&amp;gt;cigna-coverage-dental-oop&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;cigna-chcp-round-graph&amp;gt;div' idx='2' tag='DIV' /&gt;" Guid="dbb12f82-9382-4cf1-b80c-ecdc1c9cd822" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f5feaf7d34a72f8f118d9f75b2cd304e.png" xmlns="">01mmxoMNMe0-Lx10cLYPjhQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

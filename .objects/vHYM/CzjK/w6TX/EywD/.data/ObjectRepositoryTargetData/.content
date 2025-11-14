@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wE1xD8qG50yjEuTKtGzRPQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLKGSGQVSZiw3ll3Zy317s3ZKSSVPLSSVPBLEKLZEEEQPKGZGQGOVLQLKZ702Z2le7ZGGLGPLPLZqZLLLLLBOOPKZLGZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="56c50615-b209-40e6-ae27-5bc8ca1c7769" CvElementArea="306, 685, 191, 38" CvTextArea="324, 696, 155, 14" CvTextArgument="Add Additional Code" CvType="Button" DesignTimeRectangle="308, 687, 188, 36" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' Add Additional Code ' parentid='CPT_SEARCH' tag='BUTTON' type='button' /&gt;" Guid="8995bdbc-2acc-4506-82ff-2f984e11b897" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="56c50615-b209-40e6-ae27-5bc8ca1c7769" CvTextArea="306, 215, 79, 14" CvTextArgument="Procedure" CvType="Text" DesignTimeRectangle="288, 197, 500, 54" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TH' class='cg-datatable__header nosort-header-container' aaname=' Procedure ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Procedure' /&gt;" Guid="6ac07f96-8369-4dda-b64c-51d28288b1a8" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1aa82aeaf81c42cdf421a3d5a8a91c27.png" xmlns="">0UzbCgfeDykSkUWxQhmcE6Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

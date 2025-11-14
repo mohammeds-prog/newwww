@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lI5iDQ6-2kug9SiNSY5Y1g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLEGLPLGSZ1s7312wZz0y3ZKOEVVLSSVPBLEKLZEEEQPKGZGQGOVGSOLZ702Z2le7ZGGLGPLPLZLEEGPLBPZLLLLLBOOPKZLKZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="64538be7-93df-4a68-833e-281ac8aad9f7" CvType="AnyWordGroup" DesignTimeRectangle="1270, 734, 81, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl class='currency__dollars' tag='SPAN' type='' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="6a6833af-a4d0-466f-a3ed-0d30d8e644f2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="64538be7-93df-4a68-833e-281ac8aad9f7" CvTextArea="1218, 652, 102, 14" CvTextArgument="Orthodontics" CvType="Text" DesignTimeRectangle="1220, 653, 99, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' class='' tag='STRONG' aaname='Orthodontics' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Orthodontics' /&gt;" Guid="c2490a56-fcb7-4984-a657-1913e4e68ead" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e1fee5e6cf552b7394693bbc18fb85ad.png" xmlns="">0Btk6qIRMgU-CJ2KXgGCYZg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

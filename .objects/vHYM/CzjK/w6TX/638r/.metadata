@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Benefit Maximums",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "638rMepSPUylGStPGe6zwA",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/638rMepSPUylGStPGe6zwA",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/w6TXXUTEC0-zMBbyImAzXg",
+  "Created": "2025-11-10T14:43:37.4643174Z",
+  "Updated": "2025-11-10T14:43:37.4643174Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

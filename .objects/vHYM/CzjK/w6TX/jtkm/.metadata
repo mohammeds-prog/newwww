@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Coinsurance(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "jtkmf9osOUWNjH1UwKRUgw",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/jtkmf9osOUWNjH1UwKRUgw",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/w6TXXUTEC0-zMBbyImAzXg",
+  "Created": "2025-11-13T21:37:58.8223577Z",
+  "Updated": "2025-11-13T21:37:58.8223577Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

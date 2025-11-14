@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Frequency",
+  "Type": "Element",
+  "Id": "-qNeryn-VUO4kCm_XwV-OA",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/-qNeryn-VUO4kCm_XwV-OA",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/w6TXXUTEC0-zMBbyImAzXg",
+  "Created": "2025-11-14T18:32:52.2108499Z",
+  "Updated": "2025-11-14T18:32:52.2108499Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

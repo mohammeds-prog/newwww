@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TOpFn1ILakqzmGJZR8THyA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLEGLPLGSZ1s7312wZz0y3ZKOEVVLSSVPBLEKLZEEEQPKGZGQGOVGSOLZ702Z2le7ZGGLGPLPLZLEEGPLBPZLLLLLBOOPKZLKZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="64538be7-93df-4a68-833e-281ac8aad9f7" CvType="AnyWordGroup" DesignTimeRectangle="1263, 780, 75, 13" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-coverage-dental-networks&amp;gt;div&amp;gt;cigna-coverage-dental-oop&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;cigna-chcp-round-graph&amp;gt;p&amp;gt;strong' idx='2' tag='STRONG' /&gt;" Guid="324bd932-b417-4cfa-86ac-6ae45e1e7e0a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="64538be7-93df-4a68-833e-281ac8aad9f7" CvTextArea="1218, 652, 102, 14" CvTextArgument="Orthodontics" CvType="Text" DesignTimeRectangle="1220, 653, 99, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' class='' tag='STRONG' aaname='Orthodontics' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Orthodontics' /&gt;" Guid="f0a3a9a6-fe6f-4db8-b7d0-6532d0911212" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="26eb54367b23576416f6fff6d63d0dbd.png" xmlns="">0sCjrsgtLlE2jE0DYo-aXFQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

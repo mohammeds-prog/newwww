@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5A93GVDQx0S86nqjQiaCsw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLKGSGQVSZiw3ll3Zy317s3ZKSSVPLSSVPBLEKLZEEEQPKGZGQGOVLQLKZ702Z2le7ZGGLGPLPLZqZLLLLLBOOPKZLGZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="491540cd-092f-4992-a44a-c8ba1682230a" CvElementArea="1563, 546, 31, 28" CvType="Icon" DesignTimeRectangle="1568, 554, 21, 14" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl tableRow='5' tag='path' /&gt;" Guid="513260c6-aeb6-4707-beed-cca995ed7bc7" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABkAAAASCAYAAACuLnWgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD4SURBVEhLY/hPB8CALvDx0///9x+iixIPjp36iy6EasmZC//+2/v+/i+t/fP/5h2YigmBrkl/wHoTc37/f/8BIQ63ZM/Bf/+1LH+CFcEwKRa19EIsgGGfyF/wEIFbYu72C0URKRbVd6BaAMNJeb/B8nBLeqZiV0jIoqpmSPBiwzB9KHFCqkWl9cSpx0hdxFpUUEXYBzCAYQkIELIoq5R4C0AAqyUggM8iXBibBSCA0xIQIMUiXBaAAF5LQIAYi/BZAAIELQEBfBYRsgAEiLIEBLBZRIwFIEC0JSCAbBGxFoAASZaAwILlf//vP0K8BSBAsiXkALpYAgDZLB/HKRMHVAAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="491540cd-092f-4992-a44a-c8ba1682230a" CvTextArea="306, 551, 53, 14" CvTextArgument="D4341" CvType="Text" DesignTimeRectangle="308, 549, 53, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='DIV' class='' aaname='D4341' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='D4341' /&gt;" Guid="4b1801a6-1d21-4f74-ac29-b55294cd8c92" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a95fe12e8fa3b28b33cef38ff3e50c17.png" xmlns="">0BdMr3Tdo70-cIa7EwU1o7g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

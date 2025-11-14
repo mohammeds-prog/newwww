@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Procedure(4)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "nSo_7-kKn0eKPNGsEiizsQ",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/nSo_7-kKn0eKPNGsEiizsQ",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/w6TXXUTEC0-zMBbyImAzXg",
+  "Created": "2025-11-10T15:18:34.8350604Z",
+  "Updated": "2025-11-10T15:18:34.8350604Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

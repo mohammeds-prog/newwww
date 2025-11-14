@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Orthodontics",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "W3s9VHIVY06t7XzD5UiUEg",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/W3s9VHIVY06t7XzD5UiUEg",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/w6TXXUTEC0-zMBbyImAzXg",
+  "Created": "2025-11-10T14:46:24.3547961Z",
+  "Updated": "2025-11-10T14:46:24.3547961Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

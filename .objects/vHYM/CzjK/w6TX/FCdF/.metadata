@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Deductible(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "FCdFTpjzEkWXj0pk3I72Yw",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/FCdFTpjzEkWXj0pk3I72Yw",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/w6TXXUTEC0-zMBbyImAzXg",
+  "Created": "2025-11-10T14:45:01.3726551Z",
+  "Updated": "2025-11-10T14:45:01.3726551Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

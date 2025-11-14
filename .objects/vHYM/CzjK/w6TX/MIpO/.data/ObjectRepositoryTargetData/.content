@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EYK6qjwc1kimPHTOsp-2qw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/ESPBBBPQZLKLEGQEPZp31s3Zp342wl32wZQOQEVLVLEEQVPBKZPKLGQEKZGLLBEGLESZ702Z2le7ZLGLGPLPKZqZLLLLLOSPBOZLGZQPLGLQEVQZxKwlZq/den/coverage" CVScreenId="6d0923d4-6576-4998-bd43-9caa328e11dd" CvElementArea="792, 423, 215, 55" CvType="InputBox" DesignTimeRectangle="795, 426, 210, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl id='tooth_text_0' tableRow='2' tag='INPUT' /&gt;" Guid="f7a06086-4997-40ab-b4f9-3f3e5d1dfeff" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="6d0923d4-6576-4998-bd43-9caa328e11dd" CvTextArea="793, 380, 44, 14" CvTextArgument="Tooth" CvType="Text" DesignTimeRectangle="788, 362, 282, 54" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl aaname=' Tooth ' type='' tag='TH' class='cg-datatable__header nosort-header-container ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Tooth' /&gt;" Guid="5448246a-c9e9-4084-b39b-2d24cffd96ec" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6e0509f0f622b08591d5fa0bcf258387.png" xmlns="">0fHPp2nNpj0C3cw5fIzWEsw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Tooth(2)",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "RKucoUN7oEqSltorH060yA",
+  "Reference": "QME7oaHfmEK7r0bfhR0lSg/RKucoUN7oEqSltorH060yA",
+  "ParentRef": "QME7oaHfmEK7r0bfhR0lSg/w6TXXUTEC0-zMBbyImAzXg",
+  "Created": "2025-11-10T15:40:30.5354462Z",
+  "Updated": "2025-11-10T15:40:30.5354462Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

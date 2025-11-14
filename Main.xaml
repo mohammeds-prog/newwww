@@ -73,6 +73,8 @@
       <x:String>UiPath.GSuite.Activities.Drive.Enums</x:String>
       <x:String>UiPath.GSuite.Activities</x:String>
       <x:String>UiPath.GSuite.Activities.Drive</x:String>
+      <x:String>UiPath.Semantic.Activities</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -157,8 +159,34 @@
       <AssemblyReference>UiPath.GSuite</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence sap2010:Annotation.AnnotationText="" DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1293,13697" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence sap2010:Annotation.AnnotationText="" DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1290,29785" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="CROWNFREQ" />
+      <Variable x:TypeArguments="x:String" Name="CLEANDENTURE" />
+      <Variable x:TypeArguments="x:String" Name="DENTURE" />
+      <Variable x:TypeArguments="x:Boolean" Name="dedmet" />
+      <Variable x:TypeArguments="x:Boolean" Name="NOTCOVEREDORTHO" />
+      <Variable x:TypeArguments="x:Boolean" Name="NOTCOVEREDENDO" />
+      <Variable x:TypeArguments="x:String" Name="FINALORTHOPERC" />
+      <Variable x:TypeArguments="x:String" Name="FINALENDOPERC" />
+      <Variable x:TypeArguments="x:String" Name="ORTHOPERC" />
+      <Variable x:TypeArguments="x:String" Name="ENDOPERC" />
+      <Variable x:TypeArguments="x:Boolean" Name="ORTHODEDUCT" />
+      <Variable x:TypeArguments="x:Boolean" Name="ENDODEDUCT" />
+      <Variable x:TypeArguments="x:String" Name="CROW" />
+      <Variable x:TypeArguments="x:String" Name="FILL" />
+      <Variable x:TypeArguments="x:String" Name="DIAG" />
+      <Variable x:TypeArguments="scg:Dictionary(x:String, x:String)" Name="maincodemap" />
+      <Variable x:TypeArguments="x:Boolean" Name="existsdeduct" />
+      <Variable x:TypeArguments="scg:List(x:String)" Name="maincodes" />
+      <Variable x:TypeArguments="x:String" Name="finalSub" />
+      <Variable x:TypeArguments="x:String" Name="subdob" />
+      <Variable x:TypeArguments="x:String" Name="subscriber" />
+      <Variable x:TypeArguments="x:String" Name="ortho" />
+      <Variable x:TypeArguments="x:String" Name="orthoRem" />
+      <Variable x:TypeArguments="x:String" Name="famded" />
+      <Variable x:TypeArguments="x:String" Name="dedRem" />
+      <Variable x:TypeArguments="x:String" Name="Maxrem" />
       <Variable x:TypeArguments="x:String" Name="templatePath1" />
       <Variable x:TypeArguments="x:String" Name="newFilePath" />
       <Variable x:TypeArguments="x:String" Name="downloadsPath" />
@@ -189,10 +217,27 @@
       <Variable x:TypeArguments="x:String" Name="percentageInfo" />
       <Variable x:TypeArguments="x:String" Name="frequencyInfo" />
       <Variable x:TypeArguments="scg:List(x:String)" Name="batchCodes" />
-      <Variable x:TypeArguments="x:Int32" Default="0" Name="i" />
-      <Variable x:TypeArguments="x:Int32" Default="0" Name="batchSize" />
+      <Variable x:TypeArguments="x:Int32" Name="i">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Int32" />
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:Int32" Name="batchSize">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Int32" />
+        </Variable.Default>
+      </Variable>
       <Variable x:TypeArguments="scg:List(x:String)" Name="codeList" />
       <Variable x:TypeArguments="x:String" Name="finalPercentage" />
+      <Variable x:TypeArguments="x:String" Name="PERR" />
+      <Variable x:TypeArguments="x:String" Name="ORL" />
+      <Variable x:TypeArguments="x:String" Name="DIAGPERC" />
+      <Variable x:TypeArguments="x:String" Name="FILLPERC" />
+      <Variable x:TypeArguments="x:String" Name="PERRPERC" />
+      <Variable x:TypeArguments="x:String" Name="ORLPERC" />
+      <Variable x:TypeArguments="x:String" Name="CROWPERC" />
+      <Variable x:TypeArguments="x:String" Name="ENDOODED" />
+      <Variable x:TypeArguments="x:String" Name="ORTHOODED" />
     </Sequence.Variables>
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -200,19 +245,19 @@
         <x:Boolean x:Key="IsAnnotationDocked">False</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome CHCP - Patient Search" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="588,13674" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" InteractionMode="DebuggerApi" ScopeGuid="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V2">
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome CHCP - Patient Search" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="610,29762" sap2010:WorkflowViewState.IdRef="NApplicationCard_3" InteractionMode="DebuggerApi" ScopeGuid="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V2">
       <uix:NApplicationCard.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="554,13433" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="576,29521" sap2010:WorkflowViewState.IdRef="Sequence_2">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Patient ID (or SSN)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,288" sap2010:WorkflowViewState.IdRef="NTypeInto_27" InteractionMode="SameAsCard" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="[member_id]" Version="V5">
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Patient ID (or SSN)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,288" sap2010:WorkflowViewState.IdRef="NTypeInto_27" InteractionMode="SameAsCard" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="[member_id]" Version="V5">
               <uix:NTypeInto.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/search" CVScreenId="089ba833-8694-4f68-9ac7-9463caf9fd70" ContentHash="rLV0d-GeeUumt45DCJNLAw" CvElementArea="312, 686, 216, 55" CvType="InputBox" DesignTimeRectangle="315, 688, 210, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='patient_id_0' type='text' tag='INPUT' class='ng-untouched ng-pristine ng-valid' aaname='Patient ID (or SSN)' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="40c3d33e-fa30-4704-ad1d-09ca4178b79e" InformativeScreenshot="72bb98157a8672a0586ae65b74a5a096.png" Reference="QME7oaHfmEK7r0bfhR0lSg/VG_amfzf6ECbiNP4YKJVgg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Patient Search' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -233,7 +278,7 @@
                 </uix:VerifyExecutionTypeIntoOptions>
               </uix:NTypeInto.VerifyOptions>
             </uix:NTypeInto>
-            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Patient Date of Birth'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,288" sap2010:WorkflowViewState.IdRef="NTypeInto_28" InteractionMode="SameAsCard" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="[dob]" Version="V5">
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Patient Date of Birth'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,288" sap2010:WorkflowViewState.IdRef="NTypeInto_28" InteractionMode="SameAsCard" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="[dob]" Version="V5">
               <uix:NTypeInto.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/search" CVScreenId="e624f617-e71f-429f-84ad-7d07481eefd9" ContentHash="BbDG4R6eYEyWXQLCj1G10w" CvElementArea="597, 686, 155, 54" CvType="InputBox" DesignTimeRectangle="600, 688, 150, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='patient_dob_0' type='text' tag='INPUT' class='mat-datepicker-input ng-untouched ng-pristine ng-valid' aaname='Patient Date of Birth' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ad9c3208-e775-4843-8479-c5edddeafc8f" InformativeScreenshot="be33bb470d599e2d6ec5fc31b9e9c27f.png" Reference="QME7oaHfmEK7r0bfhR0lSg/2nkfl--xFkaxcyjcfK-now" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Patient Search' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -254,7 +299,7 @@
                 </uix:VerifyExecutionTypeIntoOptions>
               </uix:NTypeInto.VerifyOptions>
             </uix:NTypeInto>
-            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Search'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,227" sap2010:WorkflowViewState.IdRef="NClick_41" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Search'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,227" sap2010:WorkflowViewState.IdRef="NClick_41" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
               <uix:NClick.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/search" CVScreenId="942b5923-4c4d-4ef8-bf7a-21eb4f450634" ContentHash="Z69AWeWIS0ypGCcmhk-g2g" CvElementArea="284, 987, 107, 47" CvTextArea="311, 1001, 53, 14" CvTextArgument="Search" CvType="Button" DesignTimeRectangle="287, 988, 102, 44" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname=' Search ' tag='BUTTON' type='submit' /&gt;" Guid="a1c77d7f-8619-4ed2-8b74-8ab81846e2fd" InformativeScreenshot="35d2a08adc78bfcde4efc536755a2c24.png" Reference="QME7oaHfmEK7r0bfhR0lSg/AO2GyPjnW0usLdXuJtIJ_Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Patient Search' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
               </uix:NClick.Target>
@@ -269,7 +314,7 @@
                 </uix:VerifyExecutionOptions>
               </uix:NClick.VerifyOptions>
             </uix:NClick>
-            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'U76631871'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,227" sap2010:WorkflowViewState.IdRef="NClick_42" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'U76631871'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,227" sap2010:WorkflowViewState.IdRef="NClick_42" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
               <uix:NClick.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/results" CVScreenId="0c53373f-0e92-42c2-b256-dc20f10455ce" ContentHash="2OKs4cxhJkCx-kjqHJ5dZA" CvTextArea="328, 779, 94, 14" CvTextArgument="U76631871" CvType="Text" DesignTimeRectangle="330, 780, 93, 16" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl parentid='patientIdBody_0' tableRow='2' tag='BUTTON' /&gt;" Guid="17c3b771-07ff-4b98-9a0a-1b4043fac968" InformativeScreenshot="89eb1e47c9d194a4044fe7068a974019.png" Reference="QME7oaHfmEK7r0bfhR0lSg/JF-PoDiTwUCxNXdADAzJRg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Patient Results' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -290,7 +335,7 @@
                 </uix:VerifyExecutionOptions>
               </uix:NClick.VerifyOptions>
             </uix:NClick>
-            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Confirm Patient'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,227" sap2010:WorkflowViewState.IdRef="NClick_43" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Confirm Patient'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,227" sap2010:WorkflowViewState.IdRef="NClick_43" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
               <uix:NClick.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/results" CVScreenId="0e319181-7e92-4836-9dc7-e752fa034747" ContentHash="ySv0xT87zEG53miil0cbAQ" CvElementArea="691, 790, 169, 48" CvTextArea="716, 805, 118, 14" CvTextArgument="Confirm Patient" CvType="Button" DesignTimeRectangle="693, 792, 165, 44" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='mat-mdc-dialog-0' tag='A' /&gt;" Guid="cc6cc190-0838-472e-87e0-71661a8d6f5a" InformativeScreenshot="fb6e98639f3e1476fe1aed4f19463ce4.png" Reference="QME7oaHfmEK7r0bfhR0lSg/nT3qnN4N2UeOuAAXOfVwbQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Patient Results' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
               </uix:NClick.Target>
@@ -305,7 +350,7 @@
                 </uix:VerifyExecutionOptions>
               </uix:NClick.VerifyOptions>
             </uix:NClick>
-            <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="520,381" sap2010:WorkflowViewState.IdRef="RetryScope_3">
+            <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="542,381" sap2010:WorkflowViewState.IdRef="RetryScope_3">
               <ui:RetryScope.ActivityBody>
                 <ActivityAction>
                   <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_66">
@@ -322,7 +367,7 @@
                 <ActivityFunc x:TypeArguments="x:Boolean" />
               </ui:RetryScope.Condition>
             </ui:RetryScope>
-            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,247" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,247" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
               <uix:NMouseScroll.SearchedElement>
                 <uix:SearchedElement>
                   <uix:SearchedElement.OutUiElement>
@@ -337,7 +382,7 @@
                 </uix:SearchedElement>
               </uix:NMouseScroll.SearchedElement>
             </uix:NMouseScroll>
-            <uix:NGetText DisplayName="Get Text 'Initial Coverage Date'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,139" sap2010:WorkflowViewState.IdRef="NGetText_14" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[effectiveD]" Timeout="2" Version="V5">
+            <uix:NGetText DisplayName="Get Text 'Initial Coverage Date'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_14" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[effectiveD]" Timeout="2" Version="V5">
               <uix:NGetText.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" CVScreenId="8eaf87bd-d1d5-4256-aa9f-6c5ea99bd6b2" ContentHash="eJShmzGtg0GJC5dG1o--bQ" CvType="AnyWordGroup" DesignTimeRectangle="929, 542, 230, 56" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Subscriber Subscriber Date of Birth Plan Type Plan Renews Initial Coverage Date Current Coverage' tag='TABLE' /&gt;&lt;webctrl tableRow='5' tag='TD' /&gt;" Guid="040d93cb-3724-4ab7-a05e-73fef6a59135" InformativeScreenshot="3370f385fa668b6d90500f5b19d758cc.png" Reference="QME7oaHfmEK7r0bfhR0lSg/WZUk6et0QEa0SwgK4_EYGg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -348,7 +393,7 @@
                 </uix:TargetAnchorable>
               </uix:NGetText.Target>
             </uix:NGetText>
-            <uix:NGetText DisplayName="Get Text 'Name'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,139" sap2010:WorkflowViewState.IdRef="NGetText_5" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[Name]" Timeout="2" Version="V5">
+            <uix:NGetText DisplayName="Get Text 'Name'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_5" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[Name]" Timeout="2" Version="V5">
               <uix:NGetText.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" CVScreenId="84bb1675-14d7-4948-b0d3-46a51a83c855" ContentHash="bJAXLuXl4kmuyHYdNbSu0w" CvType="AnyWordGroup" DesignTimeRectangle="462, 574, 235, 40" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='TD' /&gt;" Guid="d819745b-62d9-4699-801e-4b688f845add" InformativeScreenshot="0fe90182e680c315decf63cb7f70f9ba.png" Reference="QME7oaHfmEK7r0bfhR0lSg/aCoA-XvAMUud1lWaKQcx-A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -359,7 +404,7 @@
                 </uix:TargetAnchorable>
               </uix:NGetText.Target>
             </uix:NGetText>
-            <uix:NGetText DisplayName="Get Text 'Patient ID'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,139" sap2010:WorkflowViewState.IdRef="NGetText_6" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[memberId]" Timeout="2" Version="V5">
+            <uix:NGetText DisplayName="Get Text 'Patient ID'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_6" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[memberId]" Timeout="2" Version="V5">
               <uix:NGetText.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" CVScreenId="ce2449d4-c728-4449-a6c1-6f6c9a560102" ContentHash="dlavTQWO5kqL0HbGgl_I5g" CvType="AnyWordGroup" DesignTimeRectangle="462, 616, 235, 40" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='TD' /&gt;" Guid="b8526153-70d5-4442-9735-86107e1795ff" InformativeScreenshot="c2a32c39dd2916c47bd7ee44ce8cc430.png" Reference="QME7oaHfmEK7r0bfhR0lSg/7jdJ94jrfE6q1tL-SXk59A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -370,7 +415,7 @@
                 </uix:TargetAnchorable>
               </uix:NGetText.Target>
             </uix:NGetText>
-            <uix:NGetText DisplayName="Get Text 'Date of Birth'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,139" sap2010:WorkflowViewState.IdRef="NGetText_7" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[DateofBirth]" Timeout="2" Version="V5">
+            <uix:NGetText DisplayName="Get Text 'Date of Birth'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_7" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[DateofBirth]" Timeout="2" Version="V5">
               <uix:NGetText.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" CVScreenId="88eced77-3a1a-42a8-8cbf-a6f1094e5655" ContentHash="t-XyPNo0aEWT6eZtixGMSQ" CvType="AnyWordGroup" DesignTimeRectangle="462, 700, 235, 40" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='4' tag='TD' /&gt;" Guid="84018286-39f9-4399-b0d3-6c9b98fea13b" InformativeScreenshot="0d43847dbfef7126b6f6eda540b8f6e9.png" Reference="QME7oaHfmEK7r0bfhR0lSg/3XHOGbNb8UeKiKmOhRdjhQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -381,7 +426,7 @@
                 </uix:TargetAnchorable>
               </uix:NGetText.Target>
             </uix:NGetText>
-            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Account #'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,139" sap2010:WorkflowViewState.IdRef="NGetText_9" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[GroupNumber]" Timeout="2" Version="V5">
+            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Account #'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_9" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[GroupNumber]" Timeout="2" Version="V5">
               <uix:NGetText.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" CVScreenId="0d74acee-3b3f-4fd8-b0af-2f3860035121" ContentHash="8RWYdWRtQk6CbQC19xWdrw" CvType="AnyWordGroup" DesignTimeRectangle="1382, 616, 230, 56" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Other Insurance? Account # Account Name Network Electronic Claims' tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='TD' /&gt;" Guid="beb5a347-1dd0-4047-9d48-ecfc8975a55d" InformativeScreenshot="1a8e82e8dba7d5fd0a343ea8a74e895a.png" Reference="QME7oaHfmEK7r0bfhR0lSg/ViFIjvnlzEGXXCeANa2A5w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -392,7 +437,7 @@
                 </uix:TargetAnchorable>
               </uix:NGetText.Target>
             </uix:NGetText>
-            <uix:NGetText DisplayName="Get Text 'Account Name'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,139" sap2010:WorkflowViewState.IdRef="NGetText_17" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[GroupName]" Timeout="2" Version="V5">
+            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Account Name'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_17" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[GroupName]" Timeout="2" Version="V5">
               <uix:NGetText.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOSSKPGQZLVPKGQQLZ73408Zl0bp3lZLSPEKLSOPKOEPSQZEEBEOPOZKKKKSEGBZ702Z2le7ZLGLGPLPGZqZLLLLLSGQPPZLGZBBBQVBEQQZ2xxwZq/den/coverage" CVScreenId="15a84599-cbed-4136-a3a0-deaedabde944" ContentHash="7BJVR4eB40iks_8gvDpU9Q" CvType="AnyWordGroup" DesignTimeRectangle="1382, 765, 172, 16" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Other Insurance? Is Cigna Primary? Other Insurance Verified Account # Account Name Network Electronic Claims' tag='TABLE' /&gt;&lt;webctrl tableRow='5' tag='SPAN' /&gt;" Guid="941b9f91-07f7-4df7-a5ad-1d4bddf39f98" InformativeScreenshot="80e73d1f0ecf331dbb4897154418a0a8.png" Reference="QME7oaHfmEK7r0bfhR0lSg/zlIkZhgAakmgO7zfqFGJHw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -403,7 +448,7 @@
                 </uix:TargetAnchorable>
               </uix:NGetText.Target>
             </uix:NGetText>
-            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Total: $2,250.00'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,139" sap2010:WorkflowViewState.IdRef="NGetText_11" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[annmax]" Timeout="2" Version="V5">
+            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Total: $2,250.00'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_11" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[annmax]" Timeout="2" Version="V5">
               <uix:NGetText.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" CVScreenId="a2684e39-478e-44a7-b337-238b372e90e9" ContentHash="QkM7HeizYEW7deTGj2hyvQ" CvType="AnyWordGroup" DesignTimeRectangle="1263, 564, 75, 13" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-coverage-dental-networks&amp;gt;div&amp;gt;cigna-coverage-dental-oop&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;cigna-chcp-round-graph&amp;gt;p&amp;gt;strong' tag='STRONG' /&gt;" Guid="81e69ada-58ea-4afe-b430-8cc2f64a2f31" InformativeScreenshot="a9042f7eebcf02c7890b976bc60d5fde.png" Reference="QME7oaHfmEK7r0bfhR0lSg/CBiL0m5Dukm-5ZpXLHOJZg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -414,7 +459,7 @@
                 </uix:TargetAnchorable>
               </uix:NGetText.Target>
             </uix:NGetText>
-            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Total: $50.00'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,139" sap2010:WorkflowViewState.IdRef="NGetText_12" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[deduct]" Timeout="2" Version="V5">
+            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Total: $50.00'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_12" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[deduct]" Timeout="2" Version="V5">
               <uix:NGetText.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5BOKGVKQKZGLLGPLGEZ2wl3e5dZjwewy8w1Xi1ZLPSVGLKOESOKLKPZEPGGSOPZOVKBKVOBZ702Z2le7ZLGLGPLPPZGLEGPLEQZLLLLLGSVEOZLBZPOEGGQOSOZ2xxwEZq/den/coverage" CVScreenId="e6bb0bfc-95a9-47a8-a2ac-24a9030d3b62" ContentHash="eGwIWkjI0Emi3OQiDnavGg" CvType="AnyWordGroup" DesignTimeRectangle="351, 583, 50, 13" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-coverage-dental-networks&amp;gt;div&amp;gt;cigna-coverage-dental-deductible&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;cigna-chcp-round-graph&amp;gt;p&amp;gt;strong' tag='STRONG' /&gt;" Guid="5fcab72a-c1bb-416c-bdb6-10373cfcb73e" InformativeScreenshot="3776c63711e7c96cdfb74d21ce9afdd0.png" Reference="QME7oaHfmEK7r0bfhR0lSg/DHUu6WZ9uUmrU_ixtuM2uw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -425,7 +470,112 @@
                 </uix:TargetAnchorable>
               </uix:NGetText.Target>
             </uix:NGetText>
-            <Assign sap:VirtualizedContainerService.HintSize="520,115" sap2010:WorkflowViewState.IdRef="Assign_25">
+            <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[dedmet]" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="UiElementExists_13">
+              <ui:UiElementExists.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="0120d1ce-711c-4956-adaf-4bb77f97403c" InformativeScreenshot="e333fa353c8008c3150cee756af5abec" Selector="&lt;webctrl css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-coverage-dental-networks&amp;gt;div&amp;gt;cigna-coverage-dental-deductible&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;cigna-chcp-round-graph&amp;gt;div' tag='DIV' /&gt;" TimeoutMS="1000">
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:UiElementExists.Target>
+            </ui:UiElementExists>
+            <If Condition="[dedmet = True]" sap:VirtualizedContainerService.HintSize="542,471" sap2010:WorkflowViewState.IdRef="If_23">
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,166" sap2010:WorkflowViewState.IdRef="Sequence_117">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_78">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[dedRem]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">MET</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,166" sap2010:WorkflowViewState.IdRef="Sequence_118">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_80">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[dedRem]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">NOT MET</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </If.Else>
+            </If>
+            <uix:NGetText DisplayName="Get Text 'Total: $150.00'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_33" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[famded]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5VGOBBBEBZGGLSGQOVZp31s704Z204X1wd31swZSGEBPLOLBKSBVPOZEPLQQLBZKGPQVQPVZ702Z2le7ZLGLGPLPPZqZLLLLLLPKBPZLGZEBGQPVPBPZ2xxwZq/den/coverage" CVScreenId="e00cfdfd-5711-4dbe-a6c5-97a3637c7e59" ContentHash="SQOZTAxdOkSgaY7M-xfkDQ" CvType="AnyWordGroup" DesignTimeRectangle="556, 742, 58, 13" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-coverage-dental-networks&amp;gt;div&amp;gt;cigna-coverage-dental-deductible&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;cigna-chcp-round-graph&amp;gt;p&amp;gt;strong' idx='2' tag='STRONG' /&gt;" Guid="35a65d28-b7d6-41e4-8514-a0edf1ca0e88" InformativeScreenshot="c248e2eebe25406e1c08e7efb05c4246.png" Reference="QME7oaHfmEK7r0bfhR0lSg/84q0g3ZyhEGrEX5kKQcIDw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="e00cfdfd-5711-4dbe-a6c5-97a3637c7e59" CvTextArea="511, 740, 104, 14" CvTextArgument="Total: $150.00" CvType="Text" DesignTimeRectangle="513, 739, 189, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='footer' type='' tag='P' aaname=' Total: ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Total: $150.00' /&gt;" Guid="28f410f0-c507-4ed8-ba3f-6aecd96c3699" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <uix:NGetText ContinueOnError="True" DisplayName="Get Text '$1,250.00'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_26" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[orthoRem]" Timeout="5" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLKGSGQVSZiw3ll3Zy317s3ZKSSVPLSSVPBLEKLZEEEQPKGZGQGOVLQLKZ702Z2le7ZGGLGPLPLZqZLLLLLBOOPKZLGZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="8dd8d0fa-0e34-4752-a7d0-1bda45d27f29" ContentHash="NyupxlwPFUuO77fxRyeaUQ" CvElementArea="1218, 632, 34, 33" CvType="RadioButton" DesignTimeRectangle="1220, 634, 394, 30" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ng-star-inserted' css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-coverage-dental-networks&amp;gt;div&amp;gt;cigna-coverage-dental-oop&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;cigna-chcp-round-graph&amp;gt;div' idx='2' tag='DIV' /&gt;" Guid="dbb12f82-9382-4cf1-b80c-ecdc1c9cd822" InformativeScreenshot="f5feaf7d34a72f8f118d9f75b2cd304e.png" Reference="QME7oaHfmEK7r0bfhR0lSg/hfu15rcV1k-sA5mVar1SXg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Orthodontics'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_22" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[ortho]" Timeout="5" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLEGLPLGSZ1s7312wZz0y3ZKOEVVLSSVPBLEKLZEEEQPKGZGQGOVGSOLZ702Z2le7ZGGLGPLPLZLEEGPLBPZLLLLLBOOPKZLKZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="64538be7-93df-4a68-833e-281ac8aad9f7" ContentHash="TOpFn1ILakqzmGJZR8THyA" CvType="AnyWordGroup" DesignTimeRectangle="1263, 780, 75, 13" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-coverage-dental-networks&amp;gt;div&amp;gt;cigna-coverage-dental-oop&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;cigna-chcp-round-graph&amp;gt;p&amp;gt;strong' idx='2' tag='STRONG' /&gt;" Guid="324bd932-b417-4cfa-86ac-6ae45e1e7e0a" InformativeScreenshot="26eb54367b23576416f6fff6d63d0dbd.png" Reference="QME7oaHfmEK7r0bfhR0lSg/UeTgtH6StUmMGgaUJXaksA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="64538be7-93df-4a68-833e-281ac8aad9f7" CvTextArea="1218, 652, 102, 14" CvTextArgument="Orthodontics" CvType="Text" DesignTimeRectangle="1220, 653, 99, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' class='' tag='STRONG' aaname='Orthodontics' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Orthodontics' /&gt;" Guid="f0a3a9a6-fe6f-4db8-b7d0-6532d0911212" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Subscriber'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_23" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[subscriber]" Timeout="5" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLKGSGQVSZiw3ll3Zy317s3ZKSSVPLSSVPBLEKLZEEEQPKGZGQGOVLQLKZ702Z2le7ZGGLGPLPLZqZLLLLLBOOPKZLGZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="3ec23564-7561-4f90-a145-2cce01d8e124" ContentHash="zo79L99LuUuweaHN4yc8YA" CvType="AnyWordGroup" DesignTimeRectangle="929, 733, 230, 40" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Subscriber Subscriber Date of Birth Plan Type Plan Renews Initial Coverage Date Current Coverage' tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='TD' /&gt;" Guid="5d3c7149-dd75-4cd7-a2f9-7e2774bd24d9" InformativeScreenshot="01c7da2b41ba4669ed48230c21980929.png" Reference="QME7oaHfmEK7r0bfhR0lSg/4bvzThi9mkOQX2b49YPU6Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="3ec23564-7561-4f90-a145-2cce01d8e124" CvTextArea="726, 744, 81, 14" CvTextArgument="Subscriber" CvType="Text" DesignTimeRectangle="727, 733, 200, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Subscriber Subscriber Date of Birth Plan Type Plan Renews Initial Coverage Date Current Coverage' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;webctrl type='' tag='TH' class='' aaname='Subscriber' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Subscriber' /&gt;" Guid="84aa65d5-86ab-49fc-a199-ac284c73289b" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Subscriber Date of Birth'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_24" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[subdob]" Timeout="5" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLKGSGQVSZiw3ll3Zy317s3ZKSSVPLSSVPBLEKLZEEEQPKGZGQGOVLQLKZ702Z2le7ZGGLGPLPLZqZLLLLLBOOPKZLGZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="8bb22a7b-b976-4209-b202-57d458176787" ContentHash="kiZO8zuZO0Ocz_minQR8jQ" CvType="AnyWordGroup" DesignTimeRectangle="929, 775, 230, 40" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Subscriber Subscriber Date of Birth Plan Type Plan Renews Initial Coverage Date Current Coverage' tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='TD' /&gt;" Guid="aa2b620b-1371-4bc7-979e-b9245d16108e" InformativeScreenshot="5473b94df6efcd31802a4817aee27a83.png" Reference="QME7oaHfmEK7r0bfhR0lSg/5V2DJjGCwEuQ3hbznQzdAg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="8bb22a7b-b976-4209-b202-57d458176787" CvTextArea="726, 786, 179, 14" CvTextArgument="Subscriber Date of Birth" CvType="Text" DesignTimeRectangle="727, 775, 200, 40" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Subscriber Subscriber Date of Birth Plan Type Plan Renews Initial Coverage Date Current Coverage' tag='TABLE' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;webctrl type='' tag='TH' class='' aaname='Subscriber Date of Birth' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Subscriber Date of Birth' /&gt;" Guid="c24c03a5-7e53-4847-946a-f1c089892e34" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Benefit Maximums'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_25" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[Maxrem]" Timeout="5" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OOGOVBSVZLKGSGQVSZiw3ll3Zy317s3ZKSSVPLSSVPBLEKLZEEEQPKGZGQGOVLQLKZ702Z2le7ZGGLGPLPLZqZLLLLLBOOPKZLGZEBPOSQBVVZ2xxwGZq/den/coverage" CVScreenId="77767a60-7cbe-440f-8bf0-60805142b618" ContentHash="mqRk1XpbS0yiIVO6OlOsNA" CvElementArea="1218, 450, 34, 34" CvType="RadioButton" DesignTimeRectangle="1220, 453, 394, 30" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ng-star-inserted' css-selector='body&amp;gt;cigna-root&amp;gt;cigna-layout-wrapper&amp;gt;cigna-layout-secure&amp;gt;div&amp;gt;main&amp;gt;div&amp;gt;cigna-patient&amp;gt;cigna-details&amp;gt;div&amp;gt;cigna-dental-wrapper&amp;gt;cigna-coverage-details-dental&amp;gt;cigna-coverage-dental-networks&amp;gt;div&amp;gt;cigna-coverage-dental-oop&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;cigna-chcp-round-graph&amp;gt;div' tag='DIV' /&gt;" Guid="b42163e6-dc8d-486a-a45c-a6cbf258f7b8" InformativeScreenshot="3a9d065f250196375084d1535d943cd5.png" Reference="QME7oaHfmEK7r0bfhR0lSg/-8dsXiPpDEi9qPaEZE_bAw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="77767a60-7cbe-440f-8bf0-60805142b618" CvTextArea="1330, 323, 173, 17" CvTextArgument="Benefit Maximums" CvType="Text" DesignTimeRectangle="1240, 319, 354, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='ng-star-inserted' tag='H3' type='' aaname=' Benefit Maximums ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Benefit Maximums' /&gt;" Guid="9e8c236b-7caa-427a-ae8b-e33fc22c886e" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <Assign sap:VirtualizedContainerService.HintSize="542,115" sap2010:WorkflowViewState.IdRef="Assign_25">
               <Assign.To>
                 <OutArgument x:TypeArguments="x:String">[templatePath]</OutArgument>
               </Assign.To>
@@ -433,7 +583,7 @@
                 <InArgument x:TypeArguments="x:String">[Path.Combine(Environment.CurrentDirectory, ".templates", "FULL BOB TEMPLATE.xlsx")]</InArgument>
               </Assign.Value>
             </Assign>
-            <Assign sap:VirtualizedContainerService.HintSize="520,115" sap2010:WorkflowViewState.IdRef="Assign_26">
+            <Assign sap:VirtualizedContainerService.HintSize="542,115" sap2010:WorkflowViewState.IdRef="Assign_26">
               <Assign.To>
                 <OutArgument x:TypeArguments="x:String">[downloadspath]</OutArgument>
               </Assign.To>
@@ -441,7 +591,7 @@
                 <InArgument x:TypeArguments="x:String">[Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Downloads", "FULL BOB TEMPLATE.xlsx")]</InArgument>
               </Assign.Value>
             </Assign>
-            <Assign sap:VirtualizedContainerService.HintSize="520,115" sap2010:WorkflowViewState.IdRef="Assign_29">
+            <Assign sap:VirtualizedContainerService.HintSize="542,115" sap2010:WorkflowViewState.IdRef="Assign_29">
               <Assign.To>
                 <OutArgument x:TypeArguments="x:String">[templatePath1]</OutArgument>
               </Assign.To>
@@ -449,7 +599,7 @@
                 <InArgument x:TypeArguments="x:String">[Path.Combine(Environment.CurrentDirectory, ".templates")]</InArgument>
               </Assign.Value>
             </Assign>
-            <Assign sap:VirtualizedContainerService.HintSize="520,116" sap2010:WorkflowViewState.IdRef="Assign_1">
+            <Assign sap:VirtualizedContainerService.HintSize="542,116" sap2010:WorkflowViewState.IdRef="Assign_1">
               <Assign.To>
                 <OutArgument x:TypeArguments="scg:List(x:String)">[codeList]</OutArgument>
               </Assign.To>
@@ -459,8 +609,8 @@
 }]</InArgument>
               </Assign.Value>
             </Assign>
-            <ui:BuildDataTable DataTable="[infoTable]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="520,92" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;Procedure_x0020_Code&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;100&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;                &lt;xs:element name=&quot;Frequency_x0020_and_x0020_Percentage&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;" />
-            <Assign sap:VirtualizedContainerService.HintSize="520,116" sap2010:WorkflowViewState.IdRef="Assign_5">
+            <ui:BuildDataTable DataTable="[infoTable]" DisplayName="Build Data Table" sap:VirtualizedContainerService.HintSize="542,92" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xA;      &lt;xs:complexType&gt;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xA;            &lt;xs:complexType&gt;&#xA;              &lt;xs:sequence&gt;&#xA;                &lt;xs:element name=&quot;Procedure_x0020_Code&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xA;                  &lt;xs:simpleType&gt;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xA;                      &lt;xs:maxLength value=&quot;100&quot; /&gt;&#xA;                    &lt;/xs:restriction&gt;&#xA;                  &lt;/xs:simpleType&gt;&#xA;                &lt;/xs:element&gt;&#xA;                &lt;xs:element name=&quot;Frequency_x0020_and_x0020_Percentage&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xA;              &lt;/xs:sequence&gt;&#xA;            &lt;/xs:complexType&gt;&#xA;          &lt;/xs:element&gt;&#xA;        &lt;/xs:choice&gt;&#xA;      &lt;/xs:complexType&gt;&#xA;    &lt;/xs:element&gt;&#xA;  &lt;/xs:schema&gt;&#xA;&lt;/NewDataSet&gt;" />
+            <Assign sap:VirtualizedContainerService.HintSize="542,116" sap2010:WorkflowViewState.IdRef="Assign_5">
               <Assign.To>
                 <OutArgument x:TypeArguments="scg:List(x:String)">[ToothCodes]</OutArgument>
               </Assign.To>
@@ -474,7 +624,7 @@
 }]</InArgument>
               </Assign.Value>
             </Assign>
-            <Assign sap:VirtualizedContainerService.HintSize="520,116" sap2010:WorkflowViewState.IdRef="Assign_6">
+            <Assign sap:VirtualizedContainerService.HintSize="542,116" sap2010:WorkflowViewState.IdRef="Assign_6">
               <Assign.To>
                 <OutArgument x:TypeArguments="scg:List(x:String)">[QuadrantCodes]</OutArgument>
               </Assign.To>
@@ -484,7 +634,7 @@
 }]</InArgument>
               </Assign.Value>
             </Assign>
-            <Assign sap:VirtualizedContainerService.HintSize="520,116" sap2010:WorkflowViewState.IdRef="Assign_7">
+            <Assign sap:VirtualizedContainerService.HintSize="542,116" sap2010:WorkflowViewState.IdRef="Assign_7">
               <Assign.To>
                 <OutArgument x:TypeArguments="scg:List(x:String)">[ArchCodes]</OutArgument>
               </Assign.To>
@@ -494,7 +644,17 @@
 }]</InArgument>
               </Assign.Value>
             </Assign>
-            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,247" sap2010:WorkflowViewState.IdRef="NMouseScroll_4" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+            <Assign sap:VirtualizedContainerService.HintSize="542,116" sap2010:WorkflowViewState.IdRef="Assign_31">
+              <Assign.To>
+                <OutArgument x:TypeArguments="scg:List(x:String)">[maincodes]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="scg:List(x:String)" xml:space="preserve">[New List(Of String) From {
+    "D0120","D2393", "D4341","D7210", "D3330","D2740" 
+}]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,247" sap2010:WorkflowViewState.IdRef="NMouseScroll_4" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
               <uix:NMouseScroll.SearchedElement>
                 <uix:SearchedElement>
                   <uix:SearchedElement.OutUiElement>
@@ -515,7 +675,7 @@
                 </uix:SearchedElement>
               </uix:NMouseScroll.SearchedElement>
             </uix:NMouseScroll>
-            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Procedure Code Search'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,227" sap2010:WorkflowViewState.IdRef="NClick_44" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Procedure Code Search'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,227" sap2010:WorkflowViewState.IdRef="NClick_44" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
               <uix:NClick.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OSSEGVOGZLGGBPLGEZx13ib34Zi32o3zZLKSVQLOGELGPPLLZPBSKVGLZGVVBBLGVPZ702Z2le7ZLGLGPLPBZLGEGPLEQZLLLLLGVSPGZLBZEBBGEPEOOZ2xxwxZq/den/coverage" CVScreenId="46003d69-d49e-4615-acf8-bce99946a9b1" ContentHash="yGqNPXsFHkOdtdVWgAc_aQ" CvElementArea="287, 405, 1351, 70" CvType="InputBox" DesignTimeRectangle="308, 428, 185, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='SPAN' type='' class='collapsible__header-text' aaname='Procedure Code Search' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Procedure Code Search' /&gt;" Guid="e568a221-635b-4554-bf69-c898c5650446" InformativeScreenshot="97363a5ccacfdd57064b60bc2ffb94d8.png" Reference="QME7oaHfmEK7r0bfhR0lSg/FEQtqIJlTEynZtSQl_MWpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>
@@ -536,19 +696,19 @@
                 </uix:VerifyExecutionOptions>
               </uix:NClick.VerifyOptions>
             </uix:NClick>
-            <ui:ForEach x:TypeArguments="x:String" CurrentIndex="{x:Null}" DisplayName="For Each currentText" sap:VirtualizedContainerService.HintSize="520,5957" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[codeList]">
+            <ui:ForEach x:TypeArguments="x:String" CurrentIndex="{x:Null}" DisplayName="For Each currentText" sap:VirtualizedContainerService.HintSize="542,11396" sap2010:WorkflowViewState.IdRef="ForEach`1_2" Values="[codeList]">
               <ui:ForEach.Body>
                 <ActivityAction x:TypeArguments="x:String">
                   <ActivityAction.Argument>
                     <DelegateInArgument x:TypeArguments="x:String" Name="currentText" />
                   </ActivityAction.Argument>
-                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="504,5826" sap2010:WorkflowViewState.IdRef="Sequence_46">
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="540,11265" sap2010:WorkflowViewState.IdRef="Sequence_46">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Procedure'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="470,288" sap2010:WorkflowViewState.IdRef="NTypeInto_25" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="[currentText]" Version="V5">
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Procedure'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="506,288" sap2010:WorkflowViewState.IdRef="NTypeInto_25" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="[currentText]" Version="V5">
                       <uix:NTypeInto.Target>
                         <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5KLPVVOBQZLKPGPLLLZ3406sdZ71s831wZOBPKKLKGPOPBSVEZEEEQPKGZOKBPOGPPZ702Z2le7ZLGLGPLPLZLKEGPLPSZLLLLLBOOPKZLBZEKQOBGLQSZ2xxwGZq/den/coverage" CVScreenId="fbd09f34-7770-42a3-86b9-122545447d93" ContentHash="oKuzMwJFaEqaGMM_EYHdiQ" CvElementArea="303, 422, 434, 57" CvType="InputBox" DesignTimeRectangle="308, 426, 425, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl id='procedure0' tableRow='2' tag='INPUT' /&gt;" Guid="61cb85e0-458e-429e-8c85-52287809db16" InformativeScreenshot="b326d1f5c33bcd923853b75e2df82f95.png" Reference="QME7oaHfmEK7r0bfhR0lSg/lniRnYMIJ0msEEp3ITCJDA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                           <uix:TargetAnchorable.Anchors>
@@ -569,7 +729,7 @@
                         </uix:VerifyExecutionTypeIntoOptions>
                       </uix:NTypeInto.VerifyOptions>
                     </uix:NTypeInto>
-                    <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="470,381" sap2010:WorkflowViewState.IdRef="RetryScope_1">
+                    <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="506,381" sap2010:WorkflowViewState.IdRef="RetryScope_1">
                       <ui:RetryScope.ActivityBody>
                         <ActivityAction>
                           <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_56">
@@ -586,7 +746,7 @@
                         <ActivityFunc x:TypeArguments="x:Boolean" />
                       </ui:RetryScope.Condition>
                     </ui:RetryScope>
-                    <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="470,170" sap2010:WorkflowViewState.IdRef="SendHotkey_16" Key="down" KeyModifiers="None" SpecialKey="True">
+                    <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="506,170" sap2010:WorkflowViewState.IdRef="SendHotkey_16" Key="down" KeyModifiers="None" SpecialKey="True">
                       <ui:SendHotkey.Target>
                         <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="0e649d80-6b66-4f49-85cf-12c134234591">
                           <ui:Target.TimeoutMS>
@@ -598,7 +758,7 @@
                         </ui:Target>
                       </ui:SendHotkey.Target>
                     </ui:SendHotkey>
-                    <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="470,170" sap2010:WorkflowViewState.IdRef="SendHotkey_17" Key="enter" KeyModifiers="None" SpecialKey="True">
+                    <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="506,170" sap2010:WorkflowViewState.IdRef="SendHotkey_17" Key="enter" KeyModifiers="None" SpecialKey="True">
                       <ui:SendHotkey.Target>
                         <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="d137ad65-17bd-49cf-8250-8e4c28b13338">
                           <ui:Target.TimeoutMS>
@@ -610,7 +770,7 @@
                         </ui:Target>
                       </ui:SendHotkey.Target>
                     </ui:SendHotkey>
-                    <If Condition="[ToothCodes.Contains(currentText)]" sap:VirtualizedContainerService.HintSize="470,568" sap2010:WorkflowViewState.IdRef="If_2">
+                    <If Condition="[ToothCodes.Contains(currentText)]" sap:VirtualizedContainerService.HintSize="506,568" sap2010:WorkflowViewState.IdRef="If_2">
                       <If.Then>
                         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,339" sap2010:WorkflowViewState.IdRef="Sequence_50">
                           <sap:WorkflowViewStateService.ViewState>
@@ -651,7 +811,7 @@
                         </Sequence>
                       </If.Else>
                     </If>
-                    <If Condition="[QuadrantCodes.Contains(currentText)]" sap:VirtualizedContainerService.HintSize="470,847" sap2010:WorkflowViewState.IdRef="If_3">
+                    <If Condition="[QuadrantCodes.Contains(currentText)]" sap:VirtualizedContainerService.HintSize="506,847" sap2010:WorkflowViewState.IdRef="If_3">
                       <If.Then>
                         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,618" sap2010:WorkflowViewState.IdRef="Sequence_52">
                           <sap:WorkflowViewStateService.ViewState>
@@ -710,7 +870,7 @@
                         </Sequence>
                       </If.Else>
                     </If>
-                    <If Condition="[ArchCodes.Contains(currentText)]" sap:VirtualizedContainerService.HintSize="470,847" sap2010:WorkflowViewState.IdRef="If_4">
+                    <If Condition="[ArchCodes.Contains(currentText)]" sap:VirtualizedContainerService.HintSize="506,847" sap2010:WorkflowViewState.IdRef="If_4">
                       <If.Then>
                         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,618" sap2010:WorkflowViewState.IdRef="Sequence_54">
                           <sap:WorkflowViewStateService.ViewState>
@@ -769,7 +929,7 @@
                         </Sequence>
                       </If.Else>
                     </If>
-                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="470,227" sap2010:WorkflowViewState.IdRef="NClick_35" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="506,227" sap2010:WorkflowViewState.IdRef="NClick_35" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
                       <uix:NClick.Target>
                         <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5KLPVVOBQZLKPGPLLLZ3406sdZ71s831wZOBPKKLKGPOPBSVEZEEEQPKGZOKBPOGPPZ702Z2le7ZLGLGPLPLZLKEGPLPSZLLLLLBOOPKZLBZEKQOBGLQSZ2xxwGZq/den/coverage" CVScreenId="b23c6669-80d2-44bc-9daf-70995bf2f402" ContentHash="7WrKOC4jJ0STq9JZYgwMzA" CvElementArea="305, 616, 108, 47" CvTextArea="332, 630, 53, 14" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="308, 617, 102, 44" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='BUTTON' type='submit' /&gt;" Guid="82a544cd-b564-4486-b56f-c7052077b2da" InformativeScreenshot="28da535fe05c06cfe0cb52204439d763.png" Reference="QME7oaHfmEK7r0bfhR0lSg/6WYPY154lk2TISYFhszr9Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive" />
                       </uix:NClick.Target>
@@ -784,7 +944,7 @@
                         </uix:VerifyExecutionOptions>
                       </uix:NClick.VerifyOptions>
                     </uix:NClick>
-                    <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[Notcovered]" sap:VirtualizedContainerService.HintSize="470,139" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
+                    <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[Notcovered]" sap:VirtualizedContainerService.HintSize="506,139" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
                       <ui:UiElementExists.Target>
                         <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a25fe736-4a3d-4e03-a363-c981dedb8d5c" InformativeScreenshot="b1e59b1b61115bed9488c7f86eaef65c" Selector="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl aaname=' Not a covered service ' tableRow='2' tag='DIV' /&gt;" TimeoutMS="250">
                           <ui:Target.WaitForReady>
@@ -793,7 +953,7 @@
                         </ui:Target>
                       </ui:UiElementExists.Target>
                     </ui:UiElementExists>
-                    <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[max]" sap:VirtualizedContainerService.HintSize="470,139" sap2010:WorkflowViewState.IdRef="UiElementExists_6">
+                    <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[max]" sap:VirtualizedContainerService.HintSize="506,139" sap2010:WorkflowViewState.IdRef="UiElementExists_6">
                       <ui:UiElementExists.Target>
                         <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="cc893191-907c-4403-aca0-e812f3d7796e" InformativeScreenshot="a22b3ae37f3839021ef1e696c84216d5" Selector="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl aaname=' Maximum ' tableRow='3' tag='DIV' /&gt;" TimeoutMS="250">
                           <ui:Target.WaitForReady>
@@ -802,7 +962,7 @@
                         </ui:Target>
                       </ui:UiElementExists.Target>
                     </ui:UiElementExists>
-                    <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[freqExists]" sap:VirtualizedContainerService.HintSize="470,139" sap2010:WorkflowViewState.IdRef="UiElementExists_3">
+                    <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[freqExists]" sap:VirtualizedContainerService.HintSize="506,139" sap2010:WorkflowViewState.IdRef="UiElementExists_3">
                       <ui:UiElementExists.Target>
                         <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="83fe855d-712c-4823-95ae-0d6b6d714a3b" InformativeScreenshot="b2ee2752ec60faedac4619c3da64f1e1" Selector="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl aaname=' Frequency ' tableRow='2' tag='DIV' /&gt;" TimeoutMS="250">
                           <ui:Target.WaitForReady>
@@ -811,7 +971,7 @@
                         </ui:Target>
                       </ui:UiElementExists.Target>
                     </ui:UiElementExists>
-                    <If Condition="[(NotCovered = False) And (freqExists = True Or max = True)]" sap:VirtualizedContainerService.HintSize="470,980" sap2010:WorkflowViewState.IdRef="If_1">
+                    <If Condition="[(NotCovered = False) And (freqExists = True Or max = True)]" sap:VirtualizedContainerService.HintSize="506,980" sap2010:WorkflowViewState.IdRef="If_1">
                       <If.Then>
                         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,675" sap2010:WorkflowViewState.IdRef="Sequence_48">
                           <Sequence.Variables>
@@ -924,8 +1084,405 @@
                         </Sequence>
                       </If.Else>
                     </If>
-                    <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{currentText, benefitInfo}]" DataTable="[infoTable]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="470,221" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
-                    <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="470,381" sap2010:WorkflowViewState.IdRef="RetryScope_2">
+                    <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[existsdeduct]" sap:VirtualizedContainerService.HintSize="506,139" sap2010:WorkflowViewState.IdRef="UiElementExists_8">
+                      <ui:UiElementExists.Target>
+                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="bacdc2f5-a6f0-4b93-b918-c1874690a31e" InformativeScreenshot="36a7e220751055f64bb9a86f48b0a662" Selector="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl aaname=' Deductible ' tableRow='2' tag='DIV' /&gt;" TimeoutMS="250">
+                          <ui:Target.WaitForReady>
+                            <InArgument x:TypeArguments="ui:WaitForReady" />
+                          </ui:Target.WaitForReady>
+                        </ui:Target>
+                      </ui:UiElementExists.Target>
+                    </ui:UiElementExists>
+                    <If Condition="[currentText = &quot;D0120&quot;]" sap:VirtualizedContainerService.HintSize="506,981" sap2010:WorkflowViewState.IdRef="If_5">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="504,752" sap2010:WorkflowViewState.IdRef="Sequence_75">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <If Condition="[existsdeduct = True]" sap:VirtualizedContainerService.HintSize="470,692" sap2010:WorkflowViewState.IdRef="If_10">
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_88">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_34">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[DIAG]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">YES</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_54">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[DIAGPERC]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[finalPercentage]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_89">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_35">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[DIAG]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">NO</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_55">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[DIAGPERC]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[finalPercentage]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="504,90" sap2010:WorkflowViewState.IdRef="Sequence_76">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentText = &quot;D2740&quot;]" sap:VirtualizedContainerService.HintSize="506,395" sap2010:WorkflowViewState.IdRef="If_24">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,166" sap2010:WorkflowViewState.IdRef="Sequence_120">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_82">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[CROWNFREQ]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">[finalFrequency]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,90" sap2010:WorkflowViewState.IdRef="Sequence_121">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentText = &quot;D2393&quot;]" sap:VirtualizedContainerService.HintSize="506,981" sap2010:WorkflowViewState.IdRef="If_11">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="504,752" sap2010:WorkflowViewState.IdRef="Sequence_93">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <If Condition="[existsdeduct = True]" sap:VirtualizedContainerService.HintSize="470,692" sap2010:WorkflowViewState.IdRef="If_12">
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_91">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_46">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[fill]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">YES</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_56">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[FILLPERC]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[finalPercentage]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_92">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_47">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[fill]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">NO</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_57">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[FILLPERC]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[finalPercentage]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="504,90" sap2010:WorkflowViewState.IdRef="Sequence_90">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentText = &quot;D4341&quot;]" sap:VirtualizedContainerService.HintSize="506,981" sap2010:WorkflowViewState.IdRef="If_13">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="504,752" sap2010:WorkflowViewState.IdRef="Sequence_96">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <If Condition="[existsdeduct = True]" sap:VirtualizedContainerService.HintSize="470,692" sap2010:WorkflowViewState.IdRef="If_14">
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_94">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_48">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[PERR]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">YES</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_58">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[PERRPERC]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[finalPercentage]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_95">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_49">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[PERR]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">NO</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_59">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[PERRPERC]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[finalPercentage]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="504,90" sap2010:WorkflowViewState.IdRef="Sequence_97">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentText = &quot;D7210&quot;]" sap:VirtualizedContainerService.HintSize="506,981" sap2010:WorkflowViewState.IdRef="If_15">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="504,752" sap2010:WorkflowViewState.IdRef="Sequence_100">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <If Condition="[existsdeduct = True]" sap:VirtualizedContainerService.HintSize="470,692" sap2010:WorkflowViewState.IdRef="If_16">
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_98">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_50">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[ORL]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">YES</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_60">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[ORLPERC]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[finalPercentage]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_99">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_51">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[ORL]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">NO</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_61">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[ORLPERC]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[finalPercentage]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="504,90" sap2010:WorkflowViewState.IdRef="Sequence_101">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                    <If Condition="[currentText = &quot;D2740&quot;]" sap:VirtualizedContainerService.HintSize="506,981" sap2010:WorkflowViewState.IdRef="If_17">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="504,752" sap2010:WorkflowViewState.IdRef="Sequence_104">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <If Condition="[existsdeduct = True]" sap:VirtualizedContainerService.HintSize="470,692" sap2010:WorkflowViewState.IdRef="If_18">
+                            <If.Then>
+                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_102">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_52">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[CROW]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">YES</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_63">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[CROWPERC]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[finalPercentage]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Then>
+                            <If.Else>
+                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_103">
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_53">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[CROW]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">NO</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                                <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_64">
+                                  <Assign.To>
+                                    <OutArgument x:TypeArguments="x:String">[CROWPERC]</OutArgument>
+                                  </Assign.To>
+                                  <Assign.Value>
+                                    <InArgument x:TypeArguments="x:String">[finalPercentage]</InArgument>
+                                  </Assign.Value>
+                                </Assign>
+                              </Sequence>
+                            </If.Else>
+                          </If>
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="504,90" sap2010:WorkflowViewState.IdRef="Sequence_105">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                    <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{currentText, benefitInfo}]" DataTable="[infoTable]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="506,221" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
+                    <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="506,381" sap2010:WorkflowViewState.IdRef="RetryScope_2">
                       <ui:RetryScope.ActivityBody>
                         <ActivityAction>
                           <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_64">
@@ -934,7 +1491,7 @@
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
-                            <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_2" />
+                            <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_2" />
                           </Sequence>
                         </ActivityAction>
                       </ui:RetryScope.ActivityBody>
@@ -942,7 +1499,7 @@
                         <ActivityFunc x:TypeArguments="x:Boolean" />
                       </ui:RetryScope.Condition>
                     </ui:RetryScope>
-                    <ui:UiElementExists DisplayName="Element Exists 'BUTTON'" Exists="[clearcode]" sap:VirtualizedContainerService.HintSize="470,139" sap2010:WorkflowViewState.IdRef="UiElementExists_4">
+                    <ui:UiElementExists DisplayName="Element Exists 'BUTTON'" Exists="[clearcode]" sap:VirtualizedContainerService.HintSize="506,139" sap2010:WorkflowViewState.IdRef="UiElementExists_4">
                       <ui:UiElementExists.Target>
                         <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a2dd7bd5-534e-4635-9d90-19b3a2a00674" InformativeScreenshot="92aedb701ac69285f6bb71dd1ce578c8" Selector="&lt;webctrl aaname=' Clear all Codes ' parentid='CPT_SEARCH' tag='BUTTON' type='button' /&gt;" TimeoutMS="1000">
                           <ui:Target.WaitForReady>
@@ -951,7 +1508,7 @@
                         </ui:Target>
                       </ui:UiElementExists.Target>
                     </ui:UiElementExists>
-                    <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'BUTTON'" sap:VirtualizedContainerService.HintSize="470,130" sap2010:WorkflowViewState.IdRef="Click_1" KeyModifiers="None" MouseButton="BTN_LEFT">
+                    <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'BUTTON'" sap:VirtualizedContainerService.HintSize="506,130" sap2010:WorkflowViewState.IdRef="Click_1" KeyModifiers="None" MouseButton="BTN_LEFT">
                       <ui:Click.CursorPosition>
                         <ui:CursorPosition Position="Center">
                           <ui:CursorPosition.OffsetX>
@@ -977,7 +1534,654 @@
                 </ActivityAction>
               </ui:ForEach.Body>
             </ui:ForEach>
-            <Assign sap:VirtualizedContainerService.HintSize="520,115" sap2010:WorkflowViewState.IdRef="Assign_12">
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Procedure'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,288" sap2010:WorkflowViewState.IdRef="NTypeInto_29" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="D3330" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5KLPVVOBQZLKPGPLLLZ3406sdZ71s831wZOBPKKLKGPOPBSVEZEEEQPKGZOKBPOGPPZ702Z2le7ZLGLGPLPLZLKEGPLPSZLLLLLBOOPKZLBZEKQOBGLQSZ2xxwGZq/den/coverage" CVScreenId="fbd09f34-7770-42a3-86b9-122545447d93" ContentHash="oKuzMwJFaEqaGMM_EYHdiQ" CvElementArea="303, 422, 434, 57" CvType="InputBox" DesignTimeRectangle="308, 426, 425, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl id='procedure0' tableRow='2' tag='INPUT' /&gt;" Guid="61cb85e0-458e-429e-8c85-52287809db16" InformativeScreenshot="b326d1f5c33bcd923853b75e2df82f95.png" Reference="QME7oaHfmEK7r0bfhR0lSg/lniRnYMIJ0msEEp3ITCJDA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="fbd09f34-7770-42a3-86b9-122545447d93" CvTextArea="306, 380, 79, 14" CvTextArgument="Procedure" CvType="Text" DesignTimeRectangle="288, 362, 500, 54" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TH' class='cg-datatable__header nosort-header-container' aaname=' Procedure ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Procedure' /&gt;" Guid="c624b42e-7c7f-4f12-8e0b-d3ae679d0bfc" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="542,381" sap2010:WorkflowViewState.IdRef="RetryScope_4">
+              <ui:RetryScope.ActivityBody>
+                <ActivityAction>
+                  <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_106">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_4" />
+                  </Sequence>
+                </ActivityAction>
+              </ui:RetryScope.ActivityBody>
+              <ui:RetryScope.Condition>
+                <ActivityFunc x:TypeArguments="x:Boolean" />
+              </ui:RetryScope.Condition>
+            </ui:RetryScope>
+            <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="542,170" sap2010:WorkflowViewState.IdRef="SendHotkey_22" Key="down" KeyModifiers="None" SpecialKey="True">
+              <ui:SendHotkey.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="0e649d80-6b66-4f49-85cf-12c134234591">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:SendHotkey.Target>
+            </ui:SendHotkey>
+            <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="542,170" sap2010:WorkflowViewState.IdRef="SendHotkey_23" Key="enter" KeyModifiers="None" SpecialKey="True">
+              <ui:SendHotkey.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="d137ad65-17bd-49cf-8250-8e4c28b13338">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:SendHotkey.Target>
+            </ui:SendHotkey>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Tooth'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,288" sap2010:WorkflowViewState.IdRef="NTypeInto_31" InteractionMode="SameAsCard" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="1" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/ESPBBBPQZLKLEGQEPZp31s3Zp342wl32wZQOQEVLVLEEQVPBKZPKLGQEKZGLLBEGLESZ702Z2le7ZLGLGPLPKZqZLLLLLOSPBOZLGZQPLGLQEVQZxKwlZq/den/coverage" CVScreenId="6d0923d4-6576-4998-bd43-9caa328e11dd" ContentHash="EYK6qjwc1kimPHTOsp-2qw" CvElementArea="792, 423, 215, 55" CvType="InputBox" DesignTimeRectangle="795, 426, 210, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl id='tooth_text_0' tableRow='2' tag='INPUT' /&gt;" Guid="f7a06086-4997-40ab-b4f9-3f3e5d1dfeff" InformativeScreenshot="6e0509f0f622b08591d5fa0bcf258387.png" IsResponsive="True" Reference="QME7oaHfmEK7r0bfhR0lSg/MIpOz1UDUEO5Rkcscv8Y5w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="6d0923d4-6576-4998-bd43-9caa328e11dd" CvTextArea="793, 380, 44, 14" CvTextArgument="Tooth" CvType="Text" DesignTimeRectangle="788, 362, 282, 54" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl aaname=' Tooth ' type='' tag='TH' class='cg-datatable__header nosort-header-container ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Tooth' /&gt;" Guid="5448246a-c9e9-4084-b39b-2d24cffd96ec" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,227" sap2010:WorkflowViewState.IdRef="NClick_47" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/ESPBBBPQZLKLEGQEPZp31s3Zp342wl32wZQOQEVLVLEEQVPBKZPKLGQEKZGLLBEGLESZ702Z2le7ZLGLGPLPKZqZLLLLLOSPBOZLGZQPLGLQEVQZxKwlZq/den/coverage" CVScreenId="e40bb2ed-fe5c-460f-a693-41b6b2c09bbe" ContentHash="bJ4xoagSnk66Zn5Xy-eEdg" CvElementArea="305, 686, 108, 46" CvTextArea="332, 700, 53, 14" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="308, 687, 102, 44" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='BUTTON' type='submit' /&gt;" Guid="1ae977f6-320f-4bce-8408-d35d1c6914a6" InformativeScreenshot="c6dceef76059972aec52aced62c3fa50.png" Reference="QME7oaHfmEK7r0bfhR0lSg/8anCV-3QLUCPPpZp1V57ow" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="e40bb2ed-fe5c-460f-a693-41b6b2c09bbe" CvTextArea="306, 380, 79, 14" CvTextArgument="Procedure" CvType="Text" DesignTimeRectangle="288, 362, 500, 54" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TH' class='cg-datatable__header nosort-header-container' aaname=' Procedure ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Procedure' /&gt;" Guid="eb82c8c7-7051-4339-b978-40554723a285" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[ENDODEDUCT]" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="UiElementExists_9">
+              <ui:UiElementExists.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="12edce5a-7ebb-486d-bce0-d8f8a255c2de" InformativeScreenshot="21598b96f98ca88999c89ef483b435fe" Selector="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl aaname=' Deductible ' tableRow='2' tag='DIV' /&gt;" TimeoutMS="5000">
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:UiElementExists.Target>
+            </ui:UiElementExists>
+            <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[NOTCOVEREDENDO]" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="UiElementExists_11">
+              <ui:UiElementExists.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a25fe736-4a3d-4e03-a363-c981dedb8d5c" InformativeScreenshot="b1e59b1b61115bed9488c7f86eaef65c" Selector="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl aaname=' Not a covered service ' tableRow='2' tag='DIV' /&gt;" TimeoutMS="250">
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:UiElementExists.Target>
+            </ui:UiElementExists>
+            <uix:NGetText DisplayName="Get Text 'Coinsurance'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_31" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[ENDOPERC]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5VGOBBBEBZGGLSGQOVZp31s704Z204X1wd31swZSGEBPLOLBKSBVPOZEPLQQLBZKGPQVQPVZ702Z2le7ZLGLGPLPPZqZLLLLLLPKBPZLGZEBGQPVPBPZ2xxwZq/den/coverage" CVScreenId="bd162179-9b77-40aa-8f6b-c9180b85bae3" ContentHash="CwzpezqY5kSN5Z0JakLMFg" CvType="AnyWordGroup" DesignTimeRectangle="1222, 492, 175, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl class='amount-text' tableRow='2' tag='DIV' /&gt;" Guid="fd5408fc-256a-4e38-bee9-bccaaee39081" InformativeScreenshot="2c8d4c2424f1552fe53dbb353649ed68.png" Reference="QME7oaHfmEK7r0bfhR0lSg/MmVIBLqUjkyijcQ3_kcAOA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="bd162179-9b77-40aa-8f6b-c9180b85bae3" CvTextArea="1220, 428, 95, 14" CvTextArgument="Coinsurance" CvType="Text" DesignTimeRectangle="1222, 426, 175, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl aaname=' Coinsurance ' type='' tag='DIV' class='cg-bold cg-margin-bottom-sm' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Coinsurance' /&gt;" Guid="32cb7334-50de-4c8c-830c-3f323d91a103" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'BUTTON'" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="Click_2" KeyModifiers="None" MouseButton="BTN_LEFT">
+              <ui:Click.CursorPosition>
+                <ui:CursorPosition Position="Center">
+                  <ui:CursorPosition.OffsetX>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetX>
+                  <ui:CursorPosition.OffsetY>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetY>
+                </ui:CursorPosition>
+              </ui:Click.CursorPosition>
+              <ui:Click.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="3e9bb761-6a60-4045-91c8-e4e518993d68" InformativeScreenshot="207b8df492396c1960a7fcba987e99bc" Selector="&lt;webctrl aaname=' Clear all Codes ' parentid='CPT_SEARCH' tag='BUTTON' type='button' /&gt;">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:Click.Target>
+            </ui:Click>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Procedure'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,288" sap2010:WorkflowViewState.IdRef="NTypeInto_33" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="D6750" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5KLPVVOBQZLKPGPLLLZ3406sdZ71s831wZOBPKKLKGPOPBSVEZEEEQPKGZOKBPOGPPZ702Z2le7ZLGLGPLPLZLKEGPLPSZLLLLLBOOPKZLBZEKQOBGLQSZ2xxwGZq/den/coverage" CVScreenId="fbd09f34-7770-42a3-86b9-122545447d93" ContentHash="oKuzMwJFaEqaGMM_EYHdiQ" CvElementArea="303, 422, 434, 57" CvType="InputBox" DesignTimeRectangle="308, 426, 425, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl id='procedure0' tableRow='2' tag='INPUT' /&gt;" Guid="61cb85e0-458e-429e-8c85-52287809db16" InformativeScreenshot="b326d1f5c33bcd923853b75e2df82f95.png" Reference="QME7oaHfmEK7r0bfhR0lSg/lniRnYMIJ0msEEp3ITCJDA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="fbd09f34-7770-42a3-86b9-122545447d93" CvTextArea="306, 380, 79, 14" CvTextArgument="Procedure" CvType="Text" DesignTimeRectangle="288, 362, 500, 54" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TH' class='cg-datatable__header nosort-header-container' aaname=' Procedure ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Procedure' /&gt;" Guid="c624b42e-7c7f-4f12-8e0b-d3ae679d0bfc" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="542,381" sap2010:WorkflowViewState.IdRef="RetryScope_7">
+              <ui:RetryScope.ActivityBody>
+                <ActivityAction>
+                  <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_119">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_7" />
+                  </Sequence>
+                </ActivityAction>
+              </ui:RetryScope.ActivityBody>
+              <ui:RetryScope.Condition>
+                <ActivityFunc x:TypeArguments="x:Boolean" />
+              </ui:RetryScope.Condition>
+            </ui:RetryScope>
+            <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="542,170" sap2010:WorkflowViewState.IdRef="SendHotkey_28" Key="down" KeyModifiers="None" SpecialKey="True">
+              <ui:SendHotkey.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="0e649d80-6b66-4f49-85cf-12c134234591">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:SendHotkey.Target>
+            </ui:SendHotkey>
+            <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="542,170" sap2010:WorkflowViewState.IdRef="SendHotkey_29" Key="enter" KeyModifiers="None" SpecialKey="True">
+              <ui:SendHotkey.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="d137ad65-17bd-49cf-8250-8e4c28b13338">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:SendHotkey.Target>
+            </ui:SendHotkey>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Tooth'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,288" sap2010:WorkflowViewState.IdRef="NTypeInto_34" InteractionMode="SameAsCard" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="1" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/ESPBBBPQZLKLEGQEPZp31s3Zp342wl32wZQOQEVLVLEEQVPBKZPKLGQEKZGLLBEGLESZ702Z2le7ZLGLGPLPKZqZLLLLLOSPBOZLGZQPLGLQEVQZxKwlZq/den/coverage" CVScreenId="6d0923d4-6576-4998-bd43-9caa328e11dd" ContentHash="EYK6qjwc1kimPHTOsp-2qw" CvElementArea="792, 423, 215, 55" CvType="InputBox" DesignTimeRectangle="795, 426, 210, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl id='tooth_text_0' tableRow='2' tag='INPUT' /&gt;" Guid="f7a06086-4997-40ab-b4f9-3f3e5d1dfeff" InformativeScreenshot="6e0509f0f622b08591d5fa0bcf258387.png" IsResponsive="True" Reference="QME7oaHfmEK7r0bfhR0lSg/MIpOz1UDUEO5Rkcscv8Y5w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="6d0923d4-6576-4998-bd43-9caa328e11dd" CvTextArea="793, 380, 44, 14" CvTextArgument="Tooth" CvType="Text" DesignTimeRectangle="788, 362, 282, 54" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl aaname=' Tooth ' type='' tag='TH' class='cg-datatable__header nosort-header-container ng-star-inserted' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Tooth' /&gt;" Guid="5448246a-c9e9-4084-b39b-2d24cffd96ec" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,227" sap2010:WorkflowViewState.IdRef="NClick_50" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/ESPBBBPQZLKLEGQEPZp31s3Zp342wl32wZQOQEVLVLEEQVPBKZPKLGQEKZGLLBEGLESZ702Z2le7ZLGLGPLPKZqZLLLLLOSPBOZLGZQPLGLQEVQZxKwlZq/den/coverage" CVScreenId="e40bb2ed-fe5c-460f-a693-41b6b2c09bbe" ContentHash="bJ4xoagSnk66Zn5Xy-eEdg" CvElementArea="305, 686, 108, 46" CvTextArea="332, 700, 53, 14" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="308, 687, 102, 44" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='BUTTON' type='submit' /&gt;" Guid="1ae977f6-320f-4bce-8408-d35d1c6914a6" InformativeScreenshot="c6dceef76059972aec52aced62c3fa50.png" Reference="QME7oaHfmEK7r0bfhR0lSg/8anCV-3QLUCPPpZp1V57ow" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="e40bb2ed-fe5c-460f-a693-41b6b2c09bbe" CvTextArea="306, 380, 79, 14" CvTextArgument="Procedure" CvType="Text" DesignTimeRectangle="288, 362, 500, 54" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TH' class='cg-datatable__header nosort-header-container' aaname=' Procedure ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Procedure' /&gt;" Guid="eb82c8c7-7051-4339-b978-40554723a285" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="542,381" sap2010:WorkflowViewState.IdRef="RetryScope_8">
+              <ui:RetryScope.ActivityBody>
+                <ActivityAction>
+                  <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_122">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_8" />
+                  </Sequence>
+                </ActivityAction>
+              </ui:RetryScope.ActivityBody>
+              <ui:RetryScope.Condition>
+                <ActivityFunc x:TypeArguments="x:Boolean" />
+              </ui:RetryScope.Condition>
+            </ui:RetryScope>
+            <uix:NGetText DisplayName="Get Text 'Frequency'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_34" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[DENTURE]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5VGOBBBEBZGGLSGQOVZp31s704Z204X1wd31swZSGEBPLOLBKSBVPOZEPLQQLBZKGPQVQPVZ702Z2le7ZLGLGPLPPZqZLLLLLLPKBPZLGZEBGQPVPBPZ2xxwZq/den/coverage" ContentHash="RmRKeI3gHU6_tnlIi7snHA" DesignTimeRectangle="1023, 537, 135, 29" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' class='' tag='I' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="c71a387b-371f-42da-848c-cae9158fbbbb" InformativeScreenshot="7eba9b3bdaf1a5c3ee972f799c40e4ed.png" Reference="QME7oaHfmEK7r0bfhR0lSg/-qNeryn-VUO4kCm_XwV-OA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="0d35542d-acc1-46d3-bf95-88f63c2f04e4" CvTextArea="1021, 428, 81, 18" CvTextArgument="Frequency" CvType="Text" DesignTimeRectangle="1023, 426, 175, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl aaname=' Frequency ' type='' tag='DIV' class='cg-bold cg-margin-bottom-sm' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Frequency' /&gt;" Guid="90ff8aef-8757-4778-a1d1-ec5aa22d3a39" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <Assign sap:VirtualizedContainerService.HintSize="542,116" sap2010:WorkflowViewState.IdRef="Assign_81">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[CLEANDENTURE]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String" xml:space="preserve">[If(
+    String.IsNullOrWhiteSpace(DENTURE),
+    "NO FREQ",
+    If(
+        Regex.IsMatch(DENTURE, "(?i)Not\s+Applicable"),
+        "NO FREQ",
+        If(
+            Regex.IsMatch(DENTURE, "(?i)Once\s+Per\s+Life\s*time"),
+            "1/LT",
+            If(
+                Regex.IsMatch(DENTURE, "(?i)(Once|Twice|Thrice|\d+|One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten)\s+Per\s+(\d+)\s+Consecutive\s+Months"),
+                Regex.Match(DENTURE, "(?i)(Once|Twice|Thrice|\d+|One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten)\s+Per\s+(\d+)\s+Consecutive\s+Months").Groups(1).Value.Replace("Once","1").Replace("Twice","2").Replace("Thrice","3").Replace("One","1").Replace("Two","2").Replace("Three","3").Replace("Four","4").Replace("Five","5").Replace("Six","6").Replace("Seven","7").Replace("Eight","8").Replace("Nine","9").Replace("Ten","10") &amp; "/" &amp; Regex.Match(DENTURE, "(?i)(Once|Twice|Thrice|\d+|One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten)\s+Per\s+(\d+)\s+Consecutive\s+Months").Groups(2).Value &amp; " MTS",
+                If(
+                    Regex.IsMatch(DENTURE, "(?i)(Once|1)\s+Per\s+(\d+)?\s*Calendar\s+Year"),
+                    "1/" &amp; If(String.IsNullOrEmpty(Regex.Match(DENTURE, "(?i)(Once|1)\s+Per\s+(\d+)?\s*Calendar\s+Year").Groups(2).Value), "", Regex.Match(DENTURE, "(?i)(Once|1)\s+Per\s+(\d+)?\s*Calendar\s+Year").Groups(2).Value &amp; " ") &amp; "CY",
+                    If(
+                        Regex.IsMatch(DENTURE, "(?i)(Twice|2)\s+Per\s+Calendar\s+Year"),
+                        "2/CY",
+                        If(
+                            Regex.IsMatch(DENTURE, "(?i)(Thrice|3)\s+Per\s+Calendar\s+Year"),
+                            "3/CY",
+                            If(
+                                Regex.IsMatch(DENTURE, "(?i)(Four|4)\s+Per\s+Calendar\s+Year"),
+                                "4/CY",
+                                If(
+                                    Regex.IsMatch(DENTURE, "(?i)(Five|5)\s+Per\s+Calendar\s+Year"),
+                                    "5/CY",
+                                   DENTURE
+                                )
+                            )
+                        )
+                    )
+                )
+            )
+        )
+    )
+)]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'BUTTON'" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="Click_4" KeyModifiers="None" MouseButton="BTN_LEFT">
+              <ui:Click.CursorPosition>
+                <ui:CursorPosition Position="Center">
+                  <ui:CursorPosition.OffsetX>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetX>
+                  <ui:CursorPosition.OffsetY>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetY>
+                </ui:CursorPosition>
+              </ui:Click.CursorPosition>
+              <ui:Click.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="3e9bb761-6a60-4045-91c8-e4e518993d68" InformativeScreenshot="207b8df492396c1960a7fcba987e99bc" Selector="&lt;webctrl aaname=' Clear all Codes ' parentid='CPT_SEARCH' tag='BUTTON' type='button' /&gt;">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:Click.Target>
+            </ui:Click>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Procedure'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,288" sap2010:WorkflowViewState.IdRef="NTypeInto_32" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Text="D8080" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5KLPVVOBQZLKPGPLLLZ3406sdZ71s831wZOBPKKLKGPOPBSVEZEEEQPKGZOKBPOGPPZ702Z2le7ZLGLGPLPLZLKEGPLPSZLLLLLBOOPKZLBZEKQOBGLQSZ2xxwGZq/den/coverage" CVScreenId="fbd09f34-7770-42a3-86b9-122545447d93" ContentHash="oKuzMwJFaEqaGMM_EYHdiQ" CvElementArea="303, 422, 434, 57" CvType="InputBox" DesignTimeRectangle="308, 426, 425, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl id='procedure0' tableRow='2' tag='INPUT' /&gt;" Guid="61cb85e0-458e-429e-8c85-52287809db16" InformativeScreenshot="b326d1f5c33bcd923853b75e2df82f95.png" Reference="QME7oaHfmEK7r0bfhR0lSg/lniRnYMIJ0msEEp3ITCJDA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="fbd09f34-7770-42a3-86b9-122545447d93" CvTextArea="306, 380, 79, 14" CvTextArgument="Procedure" CvType="Text" DesignTimeRectangle="288, 362, 500, 54" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TH' class='cg-datatable__header nosort-header-container' aaname=' Procedure ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Procedure' /&gt;" Guid="c624b42e-7c7f-4f12-8e0b-d3ae679d0bfc" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" DisplayName="Retry Scope" sap:VirtualizedContainerService.HintSize="542,381" sap2010:WorkflowViewState.IdRef="RetryScope_6">
+              <ui:RetryScope.ActivityBody>
+                <ActivityAction>
+                  <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_108">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="Delay_6" />
+                  </Sequence>
+                </ActivityAction>
+              </ui:RetryScope.ActivityBody>
+              <ui:RetryScope.Condition>
+                <ActivityFunc x:TypeArguments="x:Boolean" />
+              </ui:RetryScope.Condition>
+            </ui:RetryScope>
+            <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="542,170" sap2010:WorkflowViewState.IdRef="SendHotkey_26" Key="down" KeyModifiers="None" SpecialKey="True">
+              <ui:SendHotkey.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="0e649d80-6b66-4f49-85cf-12c134234591">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:SendHotkey.Target>
+            </ui:SendHotkey>
+            <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey" sap:VirtualizedContainerService.HintSize="542,170" sap2010:WorkflowViewState.IdRef="SendHotkey_27" Key="enter" KeyModifiers="None" SpecialKey="True">
+              <ui:SendHotkey.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="d137ad65-17bd-49cf-8250-8e4c28b13338">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:SendHotkey.Target>
+            </ui:SendHotkey>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,227" sap2010:WorkflowViewState.IdRef="NClick_49" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/ESPBBBPQZLKLEGQEPZp31s3Zp342wl32wZQOQEVLVLEEQVPBKZPKLGQEKZGLLBEGLESZ702Z2le7ZLGLGPLPKZqZLLLLLOSPBOZLGZQPLGLQEVQZxKwlZq/den/coverage" CVScreenId="e40bb2ed-fe5c-460f-a693-41b6b2c09bbe" ContentHash="bJ4xoagSnk66Zn5Xy-eEdg" CvElementArea="305, 686, 108, 46" CvTextArea="332, 700, 53, 14" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="308, 687, 102, 44" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='BUTTON' type='submit' /&gt;" Guid="1ae977f6-320f-4bce-8408-d35d1c6914a6" InformativeScreenshot="c6dceef76059972aec52aced62c3fa50.png" Reference="QME7oaHfmEK7r0bfhR0lSg/8anCV-3QLUCPPpZp1V57ow" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="e40bb2ed-fe5c-460f-a693-41b6b2c09bbe" CvTextArea="306, 380, 79, 14" CvTextArgument="Procedure" CvType="Text" DesignTimeRectangle="288, 362, 500, 54" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl type='' tag='TH' class='cg-datatable__header nosort-header-container' aaname=' Procedure ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Procedure' /&gt;" Guid="eb82c8c7-7051-4339-b978-40554723a285" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[ORTHODEDUCT]" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="UiElementExists_10">
+              <ui:UiElementExists.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="12edce5a-7ebb-486d-bce0-d8f8a255c2de" InformativeScreenshot="21598b96f98ca88999c89ef483b435fe" Selector="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl aaname=' Deductible ' tableRow='2' tag='DIV' /&gt;" TimeoutMS="5000">
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:UiElementExists.Target>
+            </ui:UiElementExists>
+            <ui:UiElementExists DisplayName="Element Exists 'DIV'" Exists="[NOTCOVEREDORTHO]" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="UiElementExists_12">
+              <ui:UiElementExists.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a25fe736-4a3d-4e03-a363-c981dedb8d5c" InformativeScreenshot="b1e59b1b61115bed9488c7f86eaef65c" Selector="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl aaname=' Not a covered service ' tableRow='2' tag='DIV' /&gt;" TimeoutMS="250">
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:UiElementExists.Target>
+            </ui:UiElementExists>
+            <uix:NGetText DisplayName="Get Text 'Coinsurance'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="NGetText_32" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" TextString="[ORTHOPERC]" Version="V5">
+              <uix:NGetText.Target>
+                <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5VGOBBBEBZGGLSGQOVZp31s704Z204X1wd31swZSGEBPLOLBKSBVPOZEPLQQLBZKGPQVQPVZ702Z2le7ZLGLGPLPPZqZLLLLLLPKBPZLGZEBGQPVPBPZ2xxwZq/den/coverage" CVScreenId="bd162179-9b77-40aa-8f6b-c9180b85bae3" ContentHash="CwzpezqY5kSN5Z0JakLMFg" CvType="AnyWordGroup" DesignTimeRectangle="1222, 492, 175, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl class='amount-text' tableRow='2' tag='DIV' /&gt;" Guid="fd5408fc-256a-4e38-bee9-bccaaee39081" InformativeScreenshot="2c8d4c2424f1552fe53dbb353649ed68.png" Reference="QME7oaHfmEK7r0bfhR0lSg/MmVIBLqUjkyijcQ3_kcAOA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="bd162179-9b77-40aa-8f6b-c9180b85bae3" CvTextArea="1220, 428, 95, 14" CvTextArgument="Coinsurance" CvType="Text" DesignTimeRectangle="1222, 426, 175, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl aaname=' Coinsurance ' type='' tag='DIV' class='cg-bold cg-margin-bottom-sm' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Coinsurance' /&gt;" Guid="32cb7334-50de-4c8c-830c-3f323d91a103" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetText.Target>
+            </uix:NGetText>
+            <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'BUTTON'" sap:VirtualizedContainerService.HintSize="542,139" sap2010:WorkflowViewState.IdRef="Click_3" KeyModifiers="None" MouseButton="BTN_LEFT">
+              <ui:Click.CursorPosition>
+                <ui:CursorPosition Position="Center">
+                  <ui:CursorPosition.OffsetX>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetX>
+                  <ui:CursorPosition.OffsetY>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetY>
+                </ui:CursorPosition>
+              </ui:Click.CursorPosition>
+              <ui:Click.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="3e9bb761-6a60-4045-91c8-e4e518993d68" InformativeScreenshot="207b8df492396c1960a7fcba987e99bc" Selector="&lt;webctrl aaname=' Clear all Codes ' parentid='CPT_SEARCH' tag='BUTTON' type='button' /&gt;">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:Click.Target>
+            </ui:Click>
+            <Assign sap:VirtualizedContainerService.HintSize="542,115" sap2010:WorkflowViewState.IdRef="Assign_67">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[FINALORTHOPERC]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String">[If(Regex.IsMatch(ORTHOPERC, "\d+%"), (100 - CInt(Regex.Match(ORTHOPERC, "(\d+)%").Groups(1).Value)).ToString &amp; "%", "")]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <Assign sap:VirtualizedContainerService.HintSize="542,115" sap2010:WorkflowViewState.IdRef="Assign_68">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[FINALENDOPERC]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String">[If(Regex.IsMatch(ENDOPERC, "\d+%"), (100 - CInt(Regex.Match(ENDOPERC, "(\d+)%").Groups(1).Value)).ToString &amp; "%", "")]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <If Condition="[ORTHODEDUCT = True]" sap:VirtualizedContainerService.HintSize="542,471" sap2010:WorkflowViewState.IdRef="If_19">
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,166" sap2010:WorkflowViewState.IdRef="Sequence_109">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_69">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[ORTHOODED]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">YES</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,166" sap2010:WorkflowViewState.IdRef="Sequence_110">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_70">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[ORTHOODED]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">NO</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </If.Else>
+            </If>
+            <If Condition="[ENDODEDUCT = True]" sap:VirtualizedContainerService.HintSize="542,471" sap2010:WorkflowViewState.IdRef="If_20">
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,166" sap2010:WorkflowViewState.IdRef="Sequence_111">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_71">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[ENDOODED]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">YES</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,166" sap2010:WorkflowViewState.IdRef="Sequence_112">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_72">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[ENDOODED]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">NO</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </If.Else>
+            </If>
+            <If Condition="[NOTCOVEREDENDO = True]" sap:VirtualizedContainerService.HintSize="542,510" sap2010:WorkflowViewState.IdRef="If_21">
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_113">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_73">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[FINALENDOPERC]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">NOT COVERED</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_76">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[ENDOODED]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">NOT COVERED</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,90" sap2010:WorkflowViewState.IdRef="Sequence_114">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </If.Else>
+            </If>
+            <If Condition="[NOTCOVEREDORTHO = True]" sap:VirtualizedContainerService.HintSize="542,510" sap2010:WorkflowViewState.IdRef="If_22">
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,281" sap2010:WorkflowViewState.IdRef="Sequence_115">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_74">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[FINALORTHOPERC]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">NOT COVERED</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <Assign sap:VirtualizedContainerService.HintSize="434,106" sap2010:WorkflowViewState.IdRef="Assign_77">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:String">[ORTHOODED]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:String">NO</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,90" sap2010:WorkflowViewState.IdRef="Sequence_116">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </If.Else>
+            </If>
+            <Assign sap:VirtualizedContainerService.HintSize="542,115" sap2010:WorkflowViewState.IdRef="Assign_12">
               <Assign.To>
                 <OutArgument x:TypeArguments="x:String">[effectiveDate]</OutArgument>
               </Assign.To>
@@ -985,7 +2189,7 @@
                 <InArgument x:TypeArguments="x:String">["'" + effectiveD]</InArgument>
               </Assign.Value>
             </Assign>
-            <Assign sap:VirtualizedContainerService.HintSize="520,115" sap2010:WorkflowViewState.IdRef="Assign_11">
+            <Assign sap:VirtualizedContainerService.HintSize="542,115" sap2010:WorkflowViewState.IdRef="Assign_11">
               <Assign.To>
                 <OutArgument x:TypeArguments="x:String">[finalName]</OutArgument>
               </Assign.To>
@@ -993,7 +2197,15 @@
                 <InArgument x:TypeArguments="x:String">[Name + " " + DateofBirth]</InArgument>
               </Assign.Value>
             </Assign>
-            <Assign sap:VirtualizedContainerService.HintSize="520,116" sap2010:WorkflowViewState.IdRef="Assign_10">
+            <Assign sap:VirtualizedContainerService.HintSize="542,115" sap2010:WorkflowViewState.IdRef="Assign_30">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[finalSub]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String">[subscriber + " " + subdob]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <Assign sap:VirtualizedContainerService.HintSize="542,116" sap2010:WorkflowViewState.IdRef="Assign_10">
               <Assign.To>
                 <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)">[extraInfo]</OutArgument>
               </Assign.To>
@@ -1005,13 +2217,48 @@
   {"B14", GroupName},
   {"B16", annmax},
   {"B18", deduct},
-  {"E53", "NOT COVERED"},
+  {"E55", "NOT COVERED"},
   {"B12", effectiveDate},
-  {"B22", "CIGNA"}
+  {"B22", "CIGNA"},
+   {"E62", "'" + ortho},
+     {"E63", "'" + orthoRem},
+	   {"B20", famded},
+	     {"B19",dedRem},
+		   {"B17",Maxrem},
+		   {"B21", "26 YEARS	"},
+		   {"B9", "P.O. BOX 188037 Chattanooga, TN 37422"},
+		   {"B8", "Cigna &amp; 800-244-6224"},
+		   {"B11", "'62308"},
+		   {"B6", finalSub}
 }]</InArgument>
               </Assign.Value>
             </Assign>
-            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[infoTable]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="520,662" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+            <Assign sap:VirtualizedContainerService.HintSize="542,116" sap2010:WorkflowViewState.IdRef="Assign_45">
+              <Assign.To>
+                <OutArgument x:TypeArguments="scg:Dictionary(x:String, x:String)">[maincodemap]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="scg:Dictionary(x:String, x:String)" xml:space="preserve">[New Dictionary(Of String, String) From {
+  {"B24", DIAG},
+    {"B25", FILL},
+	  {"B29", CROW}, 
+	    {"B27", PERR},
+		{"B28", ORL}, 
+		  {"C28", ORLPERC}, 
+		  {"C25", FILLPERC}, 
+		  {"C29", CROWPERC},
+		  {"C27", PERRPERC}, 
+		  {"C24", DIAGPERC}, 
+		   {"B30", ORTHOODED}, 
+		  {"B26", ENDOODED},
+		  {"C30", FINALORTHOPERC}, 
+		  {"C26", FINALENDOPERC}, 
+		    {"B35", CROWNFREQ}, 
+		  {"B36", CLEANDENTURE}  
+}]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[infoTable]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="542,662" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
               <ui:ForEachRow.Body>
                 <ActivityAction x:TypeArguments="sd:DataRow">
                   <ActivityAction.Argument>
@@ -1101,7 +2348,7 @@
                 </ActivityAction>
               </ui:ForEachRow.Body>
             </ui:ForEachRow>
-            <ui:ForEach x:TypeArguments="scg:KeyValuePair(x:String, x:String)" CurrentIndex="{x:Null}" DisplayName="For Each currentKeyValuePairOfTextAndText" sap:VirtualizedContainerService.HintSize="520,495" sap2010:WorkflowViewState.IdRef="ForEach`1_3" Values="[extraInfo]">
+            <ui:ForEach x:TypeArguments="scg:KeyValuePair(x:String, x:String)" CurrentIndex="{x:Null}" DisplayName="For Each currentKeyValuePairOfTextAndText" sap:VirtualizedContainerService.HintSize="542,495" sap2010:WorkflowViewState.IdRef="ForEach`1_3" Values="[extraInfo]">
               <ui:ForEach.Body>
                 <ActivityAction x:TypeArguments="scg:KeyValuePair(x:String, x:String)">
                   <ActivityAction.Argument>
@@ -1134,7 +2381,40 @@
                 </ActivityAction>
               </ui:ForEach.Body>
             </ui:ForEach>
-            <Assign sap:VirtualizedContainerService.HintSize="520,116" sap2010:WorkflowViewState.IdRef="Assign_28">
+            <ui:ForEach x:TypeArguments="scg:KeyValuePair(x:String, x:String)" CurrentIndex="{x:Null}" DisplayName="For Each currentKeyValuePairOfTextAndText" sap:VirtualizedContainerService.HintSize="542,495" sap2010:WorkflowViewState.IdRef="ForEach`1_6" Values="[maincodemap]">
+              <ui:ForEach.Body>
+                <ActivityAction x:TypeArguments="scg:KeyValuePair(x:String, x:String)">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="scg:KeyValuePair(x:String, x:String)" Name="currentKeyValuePairOfTextAndText" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="518,364" sap2010:WorkflowViewState.IdRef="Sequence_87">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:ExcelApplicationScope Password="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Excel Application Scope" sap:VirtualizedContainerService.HintSize="484,304" sap2010:WorkflowViewState.IdRef="ExcelApplicationScope_3" InstanceCachePeriod="3000" SensitivityOperation="None" WorkbookPath="[templatePath]">
+                      <ui:ExcelApplicationScope.Body>
+                        <ActivityAction x:TypeArguments="ui:WorkbookApplication">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="ui:WorkbookApplication" Name="ExcelWorkbookScope" />
+                          </ActivityAction.Argument>
+                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,171" sap2010:WorkflowViewState.IdRef="Sequence_86">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:ExcelWriteCell Cell="[currentKeyValuePairOfTextAndText.Key]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="416,111" sap2010:WorkflowViewState.IdRef="ExcelWriteCell_3" SheetName="Sheet1" Text="[currentKeyValuePairOfTextAndText.Value]" />
+                          </Sequence>
+                        </ActivityAction>
+                      </ui:ExcelApplicationScope.Body>
+                    </ui:ExcelApplicationScope>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEach.Body>
+            </ui:ForEach>
+            <Assign sap:VirtualizedContainerService.HintSize="542,116" sap2010:WorkflowViewState.IdRef="Assign_28">
               <Assign.To>
                 <OutArgument x:TypeArguments="x:String">[newFilePath]</OutArgument>
               </Assign.To>
@@ -1145,8 +2425,8 @@
 )]</InArgument>
               </Assign.Value>
             </Assign>
-            <ui:RenameFileX FileResource="{x:Null}" OutputFileResource="{x:Null}" DisplayName="Rename File" FilePath="[templatePath]" sap:VirtualizedContainerService.HintSize="520,223" sap2010:WorkflowViewState.IdRef="RenameFileX_2" KeepExtension="True" NewName="[System.IO.Path.GetFileName(newFilePath)]" />
-            <ugad:GoogleDriveApplicationScope ContinueOnError="{x:Null}" Account="mohammeds@tusksupportpartners.com" ConnectionAccountName="mohammeds@tusksupportpartners.com #2" ConnectionId="ba0aaa90-88ea-4266-bf17-b3d49afb2900" Connector="uipath-google-drive" DisplayName="Use Google Drive" sap:VirtualizedContainerService.HintSize="520,509" sap2010:WorkflowViewState.IdRef="GoogleDriveApplicationScope_2" Timeout="1000" UseConnectionService="True" UserEmail="mohammeds@tusksupportpartners.com">
+            <ui:RenameFileX FileResource="{x:Null}" OutputFileResource="{x:Null}" DisplayName="Rename File" FilePath="[templatePath]" sap:VirtualizedContainerService.HintSize="542,223" sap2010:WorkflowViewState.IdRef="RenameFileX_2" KeepExtension="True" NewName="[System.IO.Path.GetFileName(newFilePath)]" />
+            <ugad:GoogleDriveApplicationScope ContinueOnError="{x:Null}" Account="mohammeds@tusksupportpartners.com" ConnectionAccountName="mohammeds@tusksupportpartners.com #2" ConnectionId="ba0aaa90-88ea-4266-bf17-b3d49afb2900" Connector="uipath-google-drive" DisplayName="Use Google Drive" sap:VirtualizedContainerService.HintSize="542,509" sap2010:WorkflowViewState.IdRef="GoogleDriveApplicationScope_2" Timeout="1000" UseConnectionService="True" UserEmail="mohammeds@tusksupportpartners.com">
               <ugad:GoogleDriveApplicationScope.Body>
                 <ActivityAction x:TypeArguments="ugad:IGoogleDriveTarget">
                   <ActivityAction.Argument>
@@ -1173,8 +2453,8 @@
                 </InArgument>
               </ugad:GoogleDriveApplicationScope.CredentialSecret>
             </ugad:GoogleDriveApplicationScope>
-            <ui:CopyFile ContinueOnError="{x:Null}" DestinationResource="{x:Null}" PathResource="{x:Null}" Destination="[templatePath1]" DisplayName="Copy File" sap:VirtualizedContainerService.HintSize="520,224" sap2010:WorkflowViewState.IdRef="CopyFile_2" Path="[downloadspath]" />
-            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,247" sap2010:WorkflowViewState.IdRef="NMouseScroll_3" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+            <ui:CopyFile ContinueOnError="{x:Null}" DestinationResource="{x:Null}" PathResource="{x:Null}" Destination="[templatePath1]" DisplayName="Copy File" sap:VirtualizedContainerService.HintSize="542,224" sap2010:WorkflowViewState.IdRef="CopyFile_2" Path="[downloadspath]" />
+            <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,247" sap2010:WorkflowViewState.IdRef="NMouseScroll_3" InteractionMode="HardwareEvents" MovementUnits="10" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
               <uix:NMouseScroll.SearchedElement>
                 <uix:SearchedElement>
                   <uix:SearchedElement.OutUiElement>
@@ -1189,7 +2469,7 @@
                 </uix:SearchedElement>
               </uix:NMouseScroll.SearchedElement>
             </uix:NMouseScroll>
-            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Patient Search'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="520,220" sap2010:WorkflowViewState.IdRef="NClick_45" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Patient Search'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="542,220" sap2010:WorkflowViewState.IdRef="NClick_45" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="1d54401a-d862-429f-9021-1f0f278f25b6" Version="V5">
               <uix:NClick.Target>
                 <uix:TargetAnchorable BrowserURL="cignaforhcp.cigna.com/app/patient/detail/5OSSEGVOGZLGGBPLGEZx13ib34Zi32o3zZLKSVQLOGELGPPLLZPBSKVGLZGVVBBLGVPZ702Z2le7ZLGLGPLPBZLGEGPLEQZLLLLLGVSPGZLBZEBBGEPEOOZ2xxwxZq/den/coverage" CVScreenId="57e3ccae-6c07-4283-afe4-5e38239c2cd4" ContentHash="I1MasVNTAkeR1JzAz3ml-g" CvTextArea="285, 370, 106, 14" CvTextArgument="Patient Search" CvType="Text" DesignTimeRectangle="287, 371, 104, 16" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Patient Search' class='ng-star-inserted' tag='A' /&gt;" Guid="f849b979-6d68-4083-bde1-8686a734633d" InformativeScreenshot="b9d71d0efc2f88486f1567776a6a2a84.png" Reference="QME7oaHfmEK7r0bfhR0lSg/pokX4fHuZ0WyTDuPoaZQTg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
                   <uix:TargetAnchorable.Anchors>

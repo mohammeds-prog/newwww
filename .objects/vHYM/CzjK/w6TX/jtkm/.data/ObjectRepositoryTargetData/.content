@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="01bX_-QY4UeTOaBu_pkejA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="cignaforhcp.cigna.com/app/patient/detail/ESPBBBPQZLKLEGQEPZp31s3Zp342wl32wZQOQEVLVLEEQVPBKZPKLGQEKZGLLBEGLESZ702Z2le7ZLGLGPLPKZqZLLLLLOSPBOZLGZQPLGLQEVQZxKwlZq/den/coverage" CVScreenId="7d674df9-4361-4c74-a315-5c6cfb696502" CvType="AnyWordGroup" DesignTimeRectangle="1023, 592, 175, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' /&gt;&lt;webctrl class='amount-text' tableRow='2' tag='DIV' /&gt;" Guid="dce2af42-bcf0-4067-9de2-4f22fb2a1d59" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CHCP - Dental' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7d674df9-4361-4c74-a315-5c6cfb696502" CvTextArea="1021, 528, 95, 14" CvTextArgument="Coinsurance" CvType="Text" DesignTimeRectangle="1023, 526, 175, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='CPT_SEARCH' tag='TABLE' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' /&gt;&lt;webctrl aaname=' Coinsurance ' type='' tag='DIV' class='cg-bold cg-margin-bottom-sm' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Coinsurance' /&gt;" Guid="82f1e03f-ac1c-4000-ad94-98fa5dc3c998" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6e072b58379cd3fa608e0ff1759856cb.png" xmlns="">0RpMrUqdux0KY5VrHJmHXPQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
